@@ -1,0 +1,2962 @@
+[
+  {
+    "code": "S5",
+    "dish": "콘치즈",
+    "date": "2026-12-07",
+    "time": "11:00",
+    "payload": {
+      "autoPublish": true,
+      "draft": false,
+      "shortener": false,
+      "saveExternalMediaFiles": true,
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "threads"
+        }
+      ],
+      "threadsData": {
+        "replyControl": "EVERYONE",
+        "shareAsInstagramStory": false,
+        "type": "POST"
+      },
+      "twitterData": {
+        "type": "POST"
+      },
+      "text": "콘치즈 집에서 하면 왜 고깃집 맛이 안 나나 했음\n\n옥수수캔에 마요 넣고 치즈 올리는 거까진 똑같은데 집에서 하면 느끼하기만 하더라;;\n마지막에 달달짭짤한 가루 톡톡 뿌렸더니\n애들이 팬 들고 긁어먹음 ㅋㅋ\n\n고깃집 안 가도 됨",
+      "publicationDate": {
+        "dateTime": "2026-12-07T11:00:00",
+        "timezone": "Asia/Seoul"
+      },
+      "media": [
+        "https://devjin0403.github.io/threads-media/food_s/S5_post1_1.jpg",
+        "https://devjin0403.github.io/threads-media/food_s/S5_post1_2.jpg"
+      ],
+      "mediaAltText": [
+        null,
+        null
+      ],
+      "descendants": [
+        {
+          "autoPublish": true,
+          "draft": false,
+          "shortener": false,
+          "saveExternalMediaFiles": true,
+          "firstCommentText": "",
+          "providers": [
+            {
+              "network": "threads"
+            }
+          ],
+          "threadsData": {
+            "replyControl": "EVERYONE",
+            "shareAsInstagramStory": false,
+            "type": "POST"
+          },
+          "twitterData": {
+            "type": "POST"
+          },
+          "text": "쿠팡파트너스로 수수료를 지급 받습니다.\n🌽 고깃집 콘치즈 맛 내는 마지막 한 번\n마요 말고 뿌리는 가루\n\n재료\n옥수수캔 1캔\n마요네즈 2큰술\n설탕 1큰술\n모짜렐라치즈 1줌\n버터 1조각\n허니버터 시즈닝 약간\n\n🔥 설탕만 더 넣어봤는데 달기만 하고 그 짭짤한 맛이 안 났음👇\nhttps://link.coupang.com/a/jfDYiF7tNR\n\n팁\n옥수수는 물기를 꽉 빼야 질척하지 않다\n치즈는 뚜껑 덮고 약불로 녹여야 바닥이 안 탄다\n\n레시피\n1️⃣ 옥수수 체에 받쳐 물기 빼기\n2️⃣ 마요네즈 설탕 넣고 섞기\n3️⃣ 팬에 버터 녹이기\n4️⃣ 옥수수 펼쳐 담기\n5️⃣ 위에 모짜렐라 올리기\n6️⃣ 뚜껑 덮고 약불 3분\n7️⃣ 허니버터 시즈닝 뿌려 마무리",
+          "publicationDate": {
+            "dateTime": "2026-12-07T11:00:00",
+            "timezone": "Asia/Seoul"
+          },
+          "media": [
+            "https://devjin0403.github.io/threads-media/food_s/S5_post2_1.jpg",
+            "https://devjin0403.github.io/threads-media/food_s/S5_post2_2.jpg"
+          ],
+          "mediaAltText": [
+            null,
+            null
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "code": "S1",
+    "dish": "굴국밥",
+    "date": "2026-12-07",
+    "time": "17:00",
+    "payload": {
+      "autoPublish": true,
+      "draft": false,
+      "shortener": false,
+      "saveExternalMediaFiles": true,
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "threads"
+        }
+      ],
+      "threadsData": {
+        "replyControl": "EVERYONE",
+        "shareAsInstagramStory": false,
+        "type": "POST"
+      },
+      "twitterData": {
+        "type": "POST"
+      },
+      "text": "굴 철인데 굴국밥 사 먹지 마\n\n집에서 끓이면 굴 비린내만 나고 국물이 맹탕이라 매번 포기했었거든ㅠ\n국밥집 이모가 가쓰오 향 나는 가루 넣는다길래 따라 했더니\n남편이 국물부터 다 마시고 밥 말았음\n\n이번 주말에 두 번 끓임",
+      "publicationDate": {
+        "dateTime": "2026-12-07T17:00:00",
+        "timezone": "Asia/Seoul"
+      },
+      "media": [
+        "https://devjin0403.github.io/threads-media/food_s/S1_post1_1.jpg",
+        "https://devjin0403.github.io/threads-media/food_s/S1_post1_2.jpg"
+      ],
+      "mediaAltText": [
+        null,
+        null
+      ],
+      "descendants": [
+        {
+          "autoPublish": true,
+          "draft": false,
+          "shortener": false,
+          "saveExternalMediaFiles": true,
+          "firstCommentText": "",
+          "providers": [
+            {
+              "network": "threads"
+            }
+          ],
+          "threadsData": {
+            "replyControl": "EVERYONE",
+            "shareAsInstagramStory": false,
+            "type": "POST"
+          },
+          "twitterData": {
+            "type": "POST"
+          },
+          "text": "쿠팡파트너스로 수수료를 지급 받습니다.\n🦪 비린내 없는 굴국밥\n국밥집 국물은 가루 하나 차이\n\n재료\n생굴 300g\n무 1토막\n두부 2분의 1모\n부추 1줌\n다진마늘 1큰술\n새우젓 1큰술\n물 1L\n혼다시 1작은술\n\n🔥 멸치육수로 끓였을 땐 굴이랑 국물이 따로 놀아서 비렸음👇\nhttps://link.coupang.com/a/jfDTuR32Pc\n\n팁\n굴은 소금물에 살살 흔들어 씻어야 안 부서진다\n굴은 마지막에 넣어 1분만 끓여야 안 질겨진다\n\n레시피\n1️⃣ 굴 소금물에 흔들어 씻기\n2️⃣ 무 나박 썰기\n3️⃣ 물에 무 넣고 끓이기\n4️⃣ 혼다시 다진마늘 넣기\n5️⃣ 두부 넣고 2분 끓이기\n6️⃣ 굴 넣고 1분 뒤 새우젓으로 간하기\n7️⃣ 부추 올리고 밥 말기",
+          "publicationDate": {
+            "dateTime": "2026-12-07T17:00:00",
+            "timezone": "Asia/Seoul"
+          },
+          "media": [
+            "https://devjin0403.github.io/threads-media/food_s/S1_post2_1.jpg",
+            "https://devjin0403.github.io/threads-media/food_s/S1_post2_2.jpg"
+          ],
+          "mediaAltText": [
+            null,
+            null
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "code": "S14",
+    "dish": "길거리토스트",
+    "date": "2026-12-08",
+    "time": "11:00",
+    "payload": {
+      "autoPublish": true,
+      "draft": false,
+      "shortener": false,
+      "saveExternalMediaFiles": true,
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "threads"
+        }
+      ],
+      "threadsData": {
+        "replyControl": "EVERYONE",
+        "shareAsInstagramStory": false,
+        "type": "POST"
+      },
+      "twitterData": {
+        "type": "POST"
+      },
+      "text": "아니 길거리 토스트 집에서 하면 왜 그 냄새가 안 나\n\n계란 양배추 다 똑같이 넣었는데 식빵이 바삭하기만 하고 고소한 맛이 없었음;;\n포장마차 아저씨가 철판에 노란 거 쓱 바르던 거 생각나서 똑같이 했더니\n학교 앞 그 맛 그대로 나옴 ㅋㅋ\n\n애들 아침 이걸로 정착",
+      "publicationDate": {
+        "dateTime": "2026-12-08T11:00:00",
+        "timezone": "Asia/Seoul"
+      },
+      "media": [
+        "https://devjin0403.github.io/threads-media/food_s/S14_post1_1.jpg",
+        "https://devjin0403.github.io/threads-media/food_s/S14_post1_2.jpg"
+      ],
+      "mediaAltText": [
+        null,
+        null
+      ],
+      "descendants": [
+        {
+          "autoPublish": true,
+          "draft": false,
+          "shortener": false,
+          "saveExternalMediaFiles": true,
+          "firstCommentText": "",
+          "providers": [
+            {
+              "network": "threads"
+            }
+          ],
+          "threadsData": {
+            "replyControl": "EVERYONE",
+            "shareAsInstagramStory": false,
+            "type": "POST"
+          },
+          "twitterData": {
+            "type": "POST"
+          },
+          "text": "쿠팡파트너스로 수수료를 지급 받습니다.\n🍞 학교 앞 길거리토스트 그 냄새\n버터 말고 노란 그거\n\n재료\n식빵 2장\n계란 2개\n양배추 1줌\n당근 약간\n슬라이스햄 1장\n설탕 1작은술\n케첩 약간\n마가린 1큰술\n\n🔥 버터로 구워봤는데 고급진 맛은 나는데 그 길거리 냄새가 아니었음👇\nhttps://link.coupang.com/a/jfD86pQCg8\n\n팁\n양배추는 가늘게 채 썰어야 계란이랑 잘 붙는다\n설탕은 빵 위에 뿌려야 그 맛이 난다\n\n레시피\n1️⃣ 양배추 당근 채 썰기\n2️⃣ 계란 풀고 채소 섞기\n3️⃣ 팬에 마가린 녹이기\n4️⃣ 계란 네모나게 부치기\n5️⃣ 식빵도 마가린에 굽기\n6️⃣ 빵 위에 계란 햄 올리기\n7️⃣ 설탕 케첩 뿌려 덮기",
+          "publicationDate": {
+            "dateTime": "2026-12-08T11:00:00",
+            "timezone": "Asia/Seoul"
+          },
+          "media": [
+            "https://devjin0403.github.io/threads-media/food_s/S14_post2_1.jpg",
+            "https://devjin0403.github.io/threads-media/food_s/S14_post2_2.jpg"
+          ],
+          "mediaAltText": [
+            null,
+            null
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "code": "S9",
+    "dish": "닭갈비",
+    "date": "2026-12-08",
+    "time": "17:00",
+    "payload": {
+      "autoPublish": true,
+      "draft": false,
+      "shortener": false,
+      "saveExternalMediaFiles": true,
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "threads"
+        }
+      ],
+      "threadsData": {
+        "replyControl": "EVERYONE",
+        "shareAsInstagramStory": false,
+        "type": "POST"
+      },
+      "twitterData": {
+        "type": "POST"
+      },
+      "text": "춘천 닭갈비 먹으러 두 시간 운전했던 게 아까움\n\n집에서 고추장 양념 해봤자 그냥 고추장 볶음 맛이라 애들이 안 먹었었거든ㅠ\n양념 하나 바꾸고 고구마 떡 넣어 볶았더니\n마지막에 밥까지 볶아 먹고 끝남 ㄷㄷ\n\n다음 주에 또 해달래",
+      "publicationDate": {
+        "dateTime": "2026-12-08T17:00:00",
+        "timezone": "Asia/Seoul"
+      },
+      "media": [
+        "https://devjin0403.github.io/threads-media/food_s/S9_post1_1.jpg",
+        "https://devjin0403.github.io/threads-media/food_s/S9_post1_2.jpg"
+      ],
+      "mediaAltText": [
+        null,
+        null
+      ],
+      "descendants": [
+        {
+          "autoPublish": true,
+          "draft": false,
+          "shortener": false,
+          "saveExternalMediaFiles": true,
+          "firstCommentText": "",
+          "providers": [
+            {
+              "network": "threads"
+            }
+          ],
+          "threadsData": {
+            "replyControl": "EVERYONE",
+            "shareAsInstagramStory": false,
+            "type": "POST"
+          },
+          "twitterData": {
+            "type": "POST"
+          },
+          "text": "쿠팡파트너스로 수수료를 지급 받습니다.\n🍗 집에서 춘천 닭갈비\n고추장 말고 이 양념\n\n재료\n닭다리살 500g\n양배추 4분의 1통\n고구마 1개\n떡볶이떡 1줌\n대파 1대\n깻잎 10장\n닭갈비양념 4큰술\n\n🔥 고추장에 카레가루까지 넣어 흉내 냈는데 맛이 뭉개져서 결국 남겼음👇\nhttps://link.coupang.com/a/jfD26HgZoW\n\n팁\n닭은 양념에 30분 재워야 속까지 밴다\n양배추를 바닥에 깔아야 양념이 안 탄다\n\n레시피\n1️⃣ 닭다리살 한입 크기로 자르기\n2️⃣ 양념 넣고 30분 재우기\n3️⃣ 고구마 양배추 대파 썰기\n4️⃣ 팬에 양배추 깔기\n5️⃣ 닭 고구마 떡 올리기\n6️⃣ 중불에 뒤적이며 10분\n7️⃣ 깻잎 넣고 숨 죽으면 끝",
+          "publicationDate": {
+            "dateTime": "2026-12-08T17:00:00",
+            "timezone": "Asia/Seoul"
+          },
+          "media": [
+            "https://devjin0403.github.io/threads-media/food_s/S9_post2_1.jpg",
+            "https://devjin0403.github.io/threads-media/food_s/S9_post2_2.jpg"
+          ],
+          "mediaAltText": [
+            null,
+            null
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "code": "S23",
+    "dish": "훈제오리 부추무침",
+    "date": "2026-12-09",
+    "time": "11:00",
+    "payload": {
+      "autoPublish": true,
+      "draft": false,
+      "shortener": false,
+      "saveExternalMediaFiles": true,
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "threads"
+        }
+      ],
+      "threadsData": {
+        "replyControl": "EVERYONE",
+        "shareAsInstagramStory": false,
+        "type": "POST"
+      },
+      "twitterData": {
+        "type": "POST"
+      },
+      "text": "훈제오리 데워서 그냥 먹으면 세 점에서 질림\n\n느끼해서 애들도 남기고 나도 쌈장만 찍어 먹다 끝나거든;;\n부추 한 줌에 새콤한 드레싱 버무려 같이 올렸더니\n한 팩이 금방 사라짐 ㅋㅋ\n\n불 안 켜고 데우기만 하면 끝",
+      "publicationDate": {
+        "dateTime": "2026-12-09T11:00:00",
+        "timezone": "Asia/Seoul"
+      },
+      "media": [
+        "https://devjin0403.github.io/threads-media/food_s/S23_post1_1.jpg",
+        "https://devjin0403.github.io/threads-media/food_s/S23_post1_2.jpg"
+      ],
+      "mediaAltText": [
+        null,
+        null
+      ],
+      "descendants": [
+        {
+          "autoPublish": true,
+          "draft": false,
+          "shortener": false,
+          "saveExternalMediaFiles": true,
+          "firstCommentText": "",
+          "providers": [
+            {
+              "network": "threads"
+            }
+          ],
+          "threadsData": {
+            "replyControl": "EVERYONE",
+            "shareAsInstagramStory": false,
+            "type": "POST"
+          },
+          "twitterData": {
+            "type": "POST"
+          },
+          "text": "쿠팡파트너스로 수수료를 지급 받습니다.\n🦆 훈제오리 안 질리게 먹는 법\n쌈장 말고 새콤한 부추\n\n재료\n훈제오리 1팩\n부추 1줌\n양파 2분의 1개\n깨 약간\n오리엔탈 드레싱 3큰술\n\n🔥 식초에 간장 섞어 만들어봤는데 부추가 숨 죽고 물만 생겼음👇\nhttps://link.coupang.com/a/jfEjSR3xGT\n\n팁\n부추는 먹기 직전에 무쳐야 숨이 안 죽는다\n양파는 찬물에 10분 담가야 안 맵다\n\n레시피\n1️⃣ 부추 4cm로 자르기\n2️⃣ 양파 얇게 채 썰기\n3️⃣ 양파 찬물에 담그기\n4️⃣ 훈제오리 전자레인지 1분 데우기\n5️⃣ 부추 양파 물기 빼기\n6️⃣ 드레싱 넣고 살살 무치기\n7️⃣ 오리 위에 올리고 깨 뿌리기",
+          "publicationDate": {
+            "dateTime": "2026-12-09T11:00:00",
+            "timezone": "Asia/Seoul"
+          },
+          "media": [
+            "https://devjin0403.github.io/threads-media/food_s/S23_post2_1.jpg",
+            "https://devjin0403.github.io/threads-media/food_s/S23_post2_2.jpg"
+          ],
+          "mediaAltText": [
+            null,
+            null
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "code": "S15",
+    "dish": "꽁치김치찌개",
+    "date": "2026-12-09",
+    "time": "17:00",
+    "payload": {
+      "autoPublish": true,
+      "draft": false,
+      "shortener": false,
+      "saveExternalMediaFiles": true,
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "threads"
+        }
+      ],
+      "threadsData": {
+        "replyControl": "EVERYONE",
+        "shareAsInstagramStory": false,
+        "type": "POST"
+      },
+      "twitterData": {
+        "type": "POST"
+      },
+      "text": "꽁치김치찌개는 비린내 때문에 아무도 안 먹는 줄 알았음\n\n엄마가 끓여주던 건 맛있었는데 내가 하면 통조림 냄새가 국물에 그대로 남더라ㅠ\n엄마한테 물어보니 된장 반 숟갈이라고\n남편이 이거 어디서 배웠냐고 함\n\n엄마 말은 들어야 됨",
+      "publicationDate": {
+        "dateTime": "2026-12-09T17:00:00",
+        "timezone": "Asia/Seoul"
+      },
+      "media": [
+        "https://devjin0403.github.io/threads-media/food_s/S15_post1_1.jpg",
+        "https://devjin0403.github.io/threads-media/food_s/S15_post1_2.jpg"
+      ],
+      "mediaAltText": [
+        null,
+        null
+      ],
+      "descendants": [
+        {
+          "autoPublish": true,
+          "draft": false,
+          "shortener": false,
+          "saveExternalMediaFiles": true,
+          "firstCommentText": "",
+          "providers": [
+            {
+              "network": "threads"
+            }
+          ],
+          "threadsData": {
+            "replyControl": "EVERYONE",
+            "shareAsInstagramStory": false,
+            "type": "POST"
+          },
+          "twitterData": {
+            "type": "POST"
+          },
+          "text": "쿠팡파트너스로 수수료를 지급 받습니다.\n🐟 비린내 안 나는 꽁치김치찌개\n엄마가 넣던 반 숟갈\n\n재료\n꽁치통조림 1캔\n묵은지 2분의 1포기\n양파 2분의 1개\n대파 1대\n고춧가루 1큰술\n다진마늘 1큰술\n물 500ml\n재래된장 2분의 1큰술\n\n🔥 생강가루 넣어봤는데 비린내는 줄었는데 국물에서 약 냄새 났음👇\nhttps://link.coupang.com/a/jfEaiKOXrE\n\n팁\n통조림 국물은 반만 넣어야 비린내가 덜하다\n묵은지는 먼저 볶아야 국물이 깊어진다\n\n레시피\n1️⃣ 묵은지 한입 크기로 썰기\n2️⃣ 냄비에 김치 볶기\n3️⃣ 물 붓고 된장 풀기\n4️⃣ 꽁치 넣고 국물은 반만 넣기\n5️⃣ 고춧가루 마늘 넣기\n6️⃣ 중불 15분 끓이기\n7️⃣ 양파 대파 넣고 5분",
+          "publicationDate": {
+            "dateTime": "2026-12-09T17:00:00",
+            "timezone": "Asia/Seoul"
+          },
+          "media": [
+            "https://devjin0403.github.io/threads-media/food_s/S15_post2_1.jpg",
+            "https://devjin0403.github.io/threads-media/food_s/S15_post2_2.jpg"
+          ],
+          "mediaAltText": [
+            null,
+            null
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "code": "S10",
+    "dish": "타마고산도",
+    "date": "2026-12-10",
+    "time": "11:00",
+    "payload": {
+      "autoPublish": true,
+      "draft": false,
+      "shortener": false,
+      "saveExternalMediaFiles": true,
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "threads"
+        }
+      ],
+      "threadsData": {
+        "replyControl": "EVERYONE",
+        "shareAsInstagramStory": false,
+        "type": "POST"
+      },
+      "twitterData": {
+        "type": "POST"
+      },
+      "text": "편의점 타마고산도 사 먹는 거 이제 안 함\n\n집에서 계란 으깨 넣으면 퍽퍽하고 그냥 계란 샌드위치더라;;\n일본 마요로 바꿨더니 크림처럼 부드러워짐\n이 맛이었구나 싶었음\n\n식빵 남은 날은 무조건 이거",
+      "publicationDate": {
+        "dateTime": "2026-12-10T11:00:00",
+        "timezone": "Asia/Seoul"
+      },
+      "media": [
+        "https://devjin0403.github.io/threads-media/food_s/S10_post1_1.jpg",
+        "https://devjin0403.github.io/threads-media/food_s/S10_post1_2.jpg"
+      ],
+      "mediaAltText": [
+        null,
+        null
+      ],
+      "descendants": [
+        {
+          "autoPublish": true,
+          "draft": false,
+          "shortener": false,
+          "saveExternalMediaFiles": true,
+          "firstCommentText": "",
+          "providers": [
+            {
+              "network": "threads"
+            }
+          ],
+          "threadsData": {
+            "replyControl": "EVERYONE",
+            "shareAsInstagramStory": false,
+            "type": "POST"
+          },
+          "twitterData": {
+            "type": "POST"
+          },
+          "text": "쿠팡파트너스로 수수료를 지급 받습니다.\n🥚 편의점 타마고산도 그 크림 맛\n마요 하나만 바꿈\n\n재료\n식빵 4장\n삶은 계란 4개\n설탕 1작은술\n소금 약간\n후추 약간\n큐피 마요네즈 3큰술\n\n🔥 일반 마요로 하면 신맛이 튀어서 계란 맛이 묻혔음👇\nhttps://link.coupang.com/a/jfD4iNFN7I\n\n팁\n노른자를 먼저 으깨 마요와 섞어야 크림처럼 된다\n빵 테두리는 마지막에 잘라야 단면이 깔끔하다\n\n레시피\n1️⃣ 계란 12분 삶기\n2️⃣ 찬물에 식혀 껍질 까기\n3️⃣ 노른자 따로 으깨기\n4️⃣ 마요 설탕 소금 넣어 섞기\n5️⃣ 흰자 다져 넣기\n6️⃣ 식빵에 두껍게 바르고 덮기\n7️⃣ 랩 싸서 10분 뒤 자르기",
+          "publicationDate": {
+            "dateTime": "2026-12-10T11:00:00",
+            "timezone": "Asia/Seoul"
+          },
+          "media": [
+            "https://devjin0403.github.io/threads-media/food_s/S10_post2_1.jpg",
+            "https://devjin0403.github.io/threads-media/food_s/S10_post2_2.jpg"
+          ],
+          "mediaAltText": [
+            null,
+            null
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "code": "S3",
+    "dish": "김치전",
+    "date": "2026-12-10",
+    "time": "17:00",
+    "payload": {
+      "autoPublish": true,
+      "draft": false,
+      "shortener": false,
+      "saveExternalMediaFiles": true,
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "threads"
+        }
+      ],
+      "threadsData": {
+        "replyControl": "EVERYONE",
+        "shareAsInstagramStory": false,
+        "type": "POST"
+      },
+      "twitterData": {
+        "type": "POST"
+      },
+      "text": "김치전 눅눅하면 밀가루 탓임\n\n결혼하고 계속 밀가루로만 부쳤는데 가운데가 늘 떡처럼 질었거든ㅠ\n가루 하나 바꿨더니 가장자리가 과자처럼 바삭바삭\n비도 안 오는데 막걸리 사 옴 ㅋㅋ\n\n밀가루는 이제 수제비용",
+      "publicationDate": {
+        "dateTime": "2026-12-10T17:00:00",
+        "timezone": "Asia/Seoul"
+      },
+      "media": [
+        "https://devjin0403.github.io/threads-media/food_s/S3_post1_1.jpg",
+        "https://devjin0403.github.io/threads-media/food_s/S3_post1_2.jpg"
+      ],
+      "mediaAltText": [
+        null,
+        null
+      ],
+      "descendants": [
+        {
+          "autoPublish": true,
+          "draft": false,
+          "shortener": false,
+          "saveExternalMediaFiles": true,
+          "firstCommentText": "",
+          "providers": [
+            {
+              "network": "threads"
+            }
+          ],
+          "threadsData": {
+            "replyControl": "EVERYONE",
+            "shareAsInstagramStory": false,
+            "type": "POST"
+          },
+          "twitterData": {
+            "type": "POST"
+          },
+          "text": "쿠팡파트너스로 수수료를 지급 받습니다.\n🥬 바삭한 김치전\n밀가루 말고 이 가루\n\n재료\n신김치 1컵\n김치국물 3큰술\n양파 4분의 1개\n찬물 150ml\n설탕 2분의 1작은술\n식용유 넉넉히\n부침가루 1컵\n\n🔥 전분 섞어서 해봤는데 바삭하긴 한데 딱딱해서 애들이 뱉었음👇\nhttps://link.coupang.com/a/jfDVUnjJZs\n\n팁\n물은 얼음물로 해야 더 바삭하다\n기름은 넉넉히 둘러야 가장자리가 튀겨진다\n\n레시피\n1️⃣ 김치 잘게 썰기\n2️⃣ 양파 채 썰기\n3️⃣ 부침가루에 찬물 김치국물 섞기\n4️⃣ 김치 양파 설탕 넣기\n5️⃣ 팬에 기름 넉넉히 두르기\n6️⃣ 얇게 펴서 중불에 굽기\n7️⃣ 뒤집어 꾹 눌러 바삭하게",
+          "publicationDate": {
+            "dateTime": "2026-12-10T17:00:00",
+            "timezone": "Asia/Seoul"
+          },
+          "media": [
+            "https://devjin0403.github.io/threads-media/food_s/S3_post2_1.jpg",
+            "https://devjin0403.github.io/threads-media/food_s/S3_post2_2.jpg"
+          ],
+          "mediaAltText": [
+            null,
+            null
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "code": "S20",
+    "dish": "알리오올리오",
+    "date": "2026-12-11",
+    "time": "11:00",
+    "payload": {
+      "autoPublish": true,
+      "draft": false,
+      "shortener": false,
+      "saveExternalMediaFiles": true,
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "threads"
+        }
+      ],
+      "threadsData": {
+        "replyControl": "EVERYONE",
+        "shareAsInstagramStory": false,
+        "type": "POST"
+      },
+      "twitterData": {
+        "type": "POST"
+      },
+      "text": "알리오올리오 재료 세 개라고 우습게 봤다가 매번 망함\n\n마늘 기름에 면만 볶는 건데 집에서 하면 뻑뻑하고 기름 맛만 나더라;;\n기름을 좋은 걸로 바꾸니까 향부터 다름\n혼밥인데 접시 뚫을 기세로 먹음\n\n이 기름 한 병이면 여러 번 해먹음",
+      "publicationDate": {
+        "dateTime": "2026-12-11T11:00:00",
+        "timezone": "Asia/Seoul"
+      },
+      "media": [
+        "https://devjin0403.github.io/threads-media/food_s/S20_post1_1.jpg",
+        "https://devjin0403.github.io/threads-media/food_s/S20_post1_2.jpg"
+      ],
+      "mediaAltText": [
+        null,
+        null
+      ],
+      "descendants": [
+        {
+          "autoPublish": true,
+          "draft": false,
+          "shortener": false,
+          "saveExternalMediaFiles": true,
+          "firstCommentText": "",
+          "providers": [
+            {
+              "network": "threads"
+            }
+          ],
+          "threadsData": {
+            "replyControl": "EVERYONE",
+            "shareAsInstagramStory": false,
+            "type": "POST"
+          },
+          "twitterData": {
+            "type": "POST"
+          },
+          "text": "쿠팡파트너스로 수수료를 지급 받습니다.\n🍝 기름 맛 안 나는 알리오올리오\n재료 세 개라 기름이 다임\n\n재료\n스파게티면 1인분\n통마늘 8알\n페페론치노 3개\n소금 약간\n면수 1국자\n엑스트라버진 올리브오일 5큰술\n\n🔥 식용유 섞어서 아껴봤는데 마늘 향이 안 올라와서 그냥 마늘볶음면 됐음👇\nhttps://link.coupang.com/a/jfEgibefZI\n\n팁\n마늘은 약불에서 노릇해질 때까지만 익혀야 쓴맛이 안 난다\n면수를 넣고 흔들어야 소스가 뽀얗게 붙는다\n\n레시피\n1️⃣ 면 소금물에 7분 삶기\n2️⃣ 마늘 얇게 편 썰기\n3️⃣ 팬에 올리브오일 붓고 약불\n4️⃣ 마늘 페페론치노 넣고 노릇하게\n5️⃣ 면 넣고 면수 1국자\n6️⃣ 팬 흔들며 1분\n7️⃣ 불 끄고 올리브오일 한 바퀴 더",
+          "publicationDate": {
+            "dateTime": "2026-12-11T11:00:00",
+            "timezone": "Asia/Seoul"
+          },
+          "media": [
+            "https://devjin0403.github.io/threads-media/food_s/S20_post2_1.jpg",
+            "https://devjin0403.github.io/threads-media/food_s/S20_post2_2.jpg"
+          ],
+          "mediaAltText": [
+            null,
+            null
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "code": "S36",
+    "dish": "닭칼국수",
+    "date": "2026-12-11",
+    "time": "17:00",
+    "payload": {
+      "autoPublish": true,
+      "draft": false,
+      "shortener": false,
+      "saveExternalMediaFiles": true,
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "threads"
+        }
+      ],
+      "threadsData": {
+        "replyControl": "EVERYONE",
+        "shareAsInstagramStory": false,
+        "type": "POST"
+      },
+      "twitterData": {
+        "type": "POST"
+      },
+      "text": "추워지면 칼국숫집 줄 서는데 집에서 된다는 거 나만 몰랐음\n\n닭 삶아서 해봤는데 국물이 닭 냄새만 나고 밍밍해서 결국 소금만 퍼부었거든ㅠ\n국물에 가루 한 숟갈 넣었더니\n칼국숫집 그 진한 맛이 남 ㄷㄷ\n\n애들 둘 다 국물까지 비움",
+      "publicationDate": {
+        "dateTime": "2026-12-11T17:00:00",
+        "timezone": "Asia/Seoul"
+      },
+      "media": [
+        "https://devjin0403.github.io/threads-media/food_s/S36_post1_1.jpg",
+        "https://devjin0403.github.io/threads-media/food_s/S36_post1_2.jpg"
+      ],
+      "mediaAltText": [
+        null,
+        null
+      ],
+      "descendants": [
+        {
+          "autoPublish": true,
+          "draft": false,
+          "shortener": false,
+          "saveExternalMediaFiles": true,
+          "firstCommentText": "",
+          "providers": [
+            {
+              "network": "threads"
+            }
+          ],
+          "threadsData": {
+            "replyControl": "EVERYONE",
+            "shareAsInstagramStory": false,
+            "type": "POST"
+          },
+          "twitterData": {
+            "type": "POST"
+          },
+          "text": "쿠팡파트너스로 수수료를 지급 받습니다.\n🍜 칼국숫집 닭칼국수 국물\n닭 오래 안 삶아도 됨\n\n재료\n닭가슴살 2덩이\n칼국수면 2인분\n애호박 2분의 1개\n감자 1개\n대파 1대\n다진마늘 1큰술\n국간장 1큰술\n물 1.5L\n치킨스톡 1큰술\n\n🔥 닭 한 마리 두 시간 삶은 날보다 이게 더 진했음👇\nhttps://link.coupang.com/a/jfEzz79TbM\n\n팁\n면은 밀가루를 털고 넣어야 국물이 탁하지 않다\n닭은 삶은 뒤 결대로 찢어 올려야 먹기 편하다\n\n레시피\n1️⃣ 닭가슴살 물에 넣고 15분 삶기\n2️⃣ 닭 건져 결대로 찢기\n3️⃣ 국물에 치킨스톡 국간장 마늘 넣기\n4️⃣ 감자 애호박 썰어 넣기\n5️⃣ 면 털어 넣고 6분\n6️⃣ 대파 넣기\n7️⃣ 찢은 닭 올리기",
+          "publicationDate": {
+            "dateTime": "2026-12-11T17:00:00",
+            "timezone": "Asia/Seoul"
+          },
+          "media": [
+            "https://devjin0403.github.io/threads-media/food_s/S36_post2_1.jpg",
+            "https://devjin0403.github.io/threads-media/food_s/S36_post2_2.jpg"
+          ],
+          "mediaAltText": [
+            null,
+            null
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "code": "S13",
+    "dish": "떡꼬치",
+    "date": "2026-12-12",
+    "time": "11:00",
+    "payload": {
+      "autoPublish": true,
+      "draft": false,
+      "shortener": false,
+      "saveExternalMediaFiles": true,
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "threads"
+        }
+      ],
+      "threadsData": {
+        "replyControl": "EVERYONE",
+        "shareAsInstagramStory": false,
+        "type": "POST"
+      },
+      "twitterData": {
+        "type": "POST"
+      },
+      "text": "초등학교 앞 떡꼬치 소스 드디어 찾음\n\n케첩 고추장 섞어 발라봤는데 그 매콤달콤 끈적한 맛이 안 나서 애들이 떡만 빼먹더라;;\n소스에 빨간 거 한 숟갈 섞었더니\n아들이 학교 앞 거보다 맛있대 ㅋㅋ\n\n용돈 아끼라고 해줌",
+      "publicationDate": {
+        "dateTime": "2026-12-12T11:00:00",
+        "timezone": "Asia/Seoul"
+      },
+      "media": [
+        "https://devjin0403.github.io/threads-media/food_s/S13_post1_1.jpg",
+        "https://devjin0403.github.io/threads-media/food_s/S13_post1_2.jpg"
+      ],
+      "mediaAltText": [
+        null,
+        null
+      ],
+      "descendants": [
+        {
+          "autoPublish": true,
+          "draft": false,
+          "shortener": false,
+          "saveExternalMediaFiles": true,
+          "firstCommentText": "",
+          "providers": [
+            {
+              "network": "threads"
+            }
+          ],
+          "threadsData": {
+            "replyControl": "EVERYONE",
+            "shareAsInstagramStory": false,
+            "type": "POST"
+          },
+          "twitterData": {
+            "type": "POST"
+          },
+          "text": "쿠팡파트너스로 수수료를 지급 받습니다.\n🍡 학교 앞 떡꼬치 소스\n케첩 고추장에 하나 더\n\n재료\n떡볶이떡 20개\n케첩 3큰술\n고추장 1큰술\n올리고당 2큰술\n물 2큰술\n식용유 약간\n불닭소스 1큰술\n\n🔥 고춧가루 넣어서 맵기 올려봤는데 소스가 까끌해서 실패함👇\nhttps://link.coupang.com/a/jfD7TXBB4S\n\n팁\n떡은 끓는 물에 살짝 데쳐야 속까지 말랑하다\n소스는 약불에서 끈적해질 때까지 졸여야 떡에 붙는다\n\n레시피\n1️⃣ 떡 끓는 물에 1분 데치기\n2️⃣ 꼬치에 5개씩 끼우기\n3️⃣ 팬에 기름 두르고 굴려가며 굽기\n4️⃣ 케첩 고추장 올리고당 물 섞기\n5️⃣ 불닭소스 1큰술 넣기\n6️⃣ 약불에 소스 졸이기\n7️⃣ 떡꼬치에 소스 발라 한 번 더 굽기",
+          "publicationDate": {
+            "dateTime": "2026-12-12T11:00:00",
+            "timezone": "Asia/Seoul"
+          },
+          "media": [
+            "https://devjin0403.github.io/threads-media/food_s/S13_post2_1.jpg",
+            "https://devjin0403.github.io/threads-media/food_s/S13_post2_2.jpg"
+          ],
+          "mediaAltText": [
+            null,
+            null
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "code": "S4",
+    "dish": "소갈비찜",
+    "date": "2026-12-12",
+    "time": "17:00",
+    "payload": {
+      "autoPublish": true,
+      "draft": false,
+      "shortener": false,
+      "saveExternalMediaFiles": true,
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "threads"
+        }
+      ],
+      "threadsData": {
+        "replyControl": "EVERYONE",
+        "shareAsInstagramStory": false,
+        "type": "POST"
+      },
+      "twitterData": {
+        "type": "POST"
+      },
+      "text": "연말 갈비찜 매번 실패했으면 양념 문제였던 거임\n\n간장 설탕에 배 갈아 넣고 했는데 고기는 질기고 간이 겉에만 묻어서 시댁에서 체면 구김ㅠ\n양념 하나 사서 그대로 부었더니 뼈에서 살이 쏙 빠짐\n시어머니가 레시피 물어봄 ㄷㄷ\n\n올해 연말은 이걸로 감",
+      "publicationDate": {
+        "dateTime": "2026-12-12T17:00:00",
+        "timezone": "Asia/Seoul"
+      },
+      "media": [
+        "https://devjin0403.github.io/threads-media/food_s/S4_post1_1.jpg",
+        "https://devjin0403.github.io/threads-media/food_s/S4_post1_2.jpg"
+      ],
+      "mediaAltText": [
+        null,
+        null
+      ],
+      "descendants": [
+        {
+          "autoPublish": true,
+          "draft": false,
+          "shortener": false,
+          "saveExternalMediaFiles": true,
+          "firstCommentText": "",
+          "providers": [
+            {
+              "network": "threads"
+            }
+          ],
+          "threadsData": {
+            "replyControl": "EVERYONE",
+            "shareAsInstagramStory": false,
+            "type": "POST"
+          },
+          "twitterData": {
+            "type": "POST"
+          },
+          "text": "쿠팡파트너스로 수수료를 지급 받습니다.\n🥩 시댁에서 칭찬받은 소갈비찜\n간장 배합 말고 이 양념\n\n재료\n소갈비 1kg\n무 4분의 1개\n당근 1개\n표고버섯 4개\n대추 5알\n물 500ml\n갈비찜양념 1병\n\n🔥 배 갈고 간장 배합 맞추느라 한 시간 걸렸는데 이거 부은 게 더 맛있어서 허무했음👇\nhttps://link.coupang.com/a/jfDW6Ege96\n\n팁\n갈비는 찬물에 2시간 담가 핏물을 빼야 누린내가 안 난다\n한 번 데친 물은 버리고 새 물로 졸여야 국물이 깔끔하다\n\n레시피\n1️⃣ 갈비 찬물에 2시간 담그기\n2️⃣ 끓는 물에 5분 데쳐 헹구기\n3️⃣ 냄비에 갈비 양념 물 넣기\n4️⃣ 뚜껑 덮고 중불 40분\n5️⃣ 무 당근 표고 대추 넣기\n6️⃣ 20분 더 졸이기\n7️⃣ 국물 자작해지면 불 끄기",
+          "publicationDate": {
+            "dateTime": "2026-12-12T17:00:00",
+            "timezone": "Asia/Seoul"
+          },
+          "media": [
+            "https://devjin0403.github.io/threads-media/food_s/S4_post2_1.jpg",
+            "https://devjin0403.github.io/threads-media/food_s/S4_post2_2.jpg"
+          ],
+          "mediaAltText": [
+            null,
+            null
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "code": "S27",
+    "dish": "그릭요거트 볼",
+    "date": "2026-12-13",
+    "time": "11:00",
+    "payload": {
+      "autoPublish": true,
+      "draft": false,
+      "shortener": false,
+      "saveExternalMediaFiles": true,
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "threads"
+        }
+      ],
+      "threadsData": {
+        "replyControl": "EVERYONE",
+        "shareAsInstagramStory": false,
+        "type": "POST"
+      },
+      "twitterData": {
+        "type": "POST"
+      },
+      "text": "그릭요거트 비싸게 사서 세 숟갈 먹고 냉장고행이었음\n\n꾸덕한 건 좋은데 그냥 먹으면 시큼하기만 해서 손이 안 가더라ㅠ\n위에 바삭한 거 한 줌 올렸더니\n아침마다 내가 먼저 꺼내 먹음 ㅋㅋ\n\n불 안 켜고 1분 컷",
+      "publicationDate": {
+        "dateTime": "2026-12-13T11:00:00",
+        "timezone": "Asia/Seoul"
+      },
+      "media": [
+        "https://devjin0403.github.io/threads-media/food_s/S27_post1_1.jpg",
+        "https://devjin0403.github.io/threads-media/food_s/S27_post1_2.jpg"
+      ],
+      "mediaAltText": [
+        null,
+        null
+      ],
+      "descendants": [
+        {
+          "autoPublish": true,
+          "draft": false,
+          "shortener": false,
+          "saveExternalMediaFiles": true,
+          "firstCommentText": "",
+          "providers": [
+            {
+              "network": "threads"
+            }
+          ],
+          "threadsData": {
+            "replyControl": "EVERYONE",
+            "shareAsInstagramStory": false,
+            "type": "POST"
+          },
+          "twitterData": {
+            "type": "POST"
+          },
+          "text": "쿠팡파트너스로 수수료를 지급 받습니다.\n🥣 그릭요거트 끝까지 먹게 되는 법\n꿀만 뿌리면 금방 질림\n\n재료\n그릭요거트 1컵\n바나나 2분의 1개\n블루베리 1줌\n꿀 1큰술\n그래놀라 1줌\n\n🔥 시리얼 올려봤는데 금방 눅눅해져서 죽처럼 됐음👇\nhttps://link.coupang.com/a/jfEoFSgt76\n\n팁\n그래놀라는 먹기 직전에 올려야 바삭하다\n과일은 물기를 닦아야 요거트가 안 묽어진다\n\n레시피\n1️⃣ 그릇에 그릭요거트 담기\n2️⃣ 숟가락 뒤로 넓게 펴기\n3️⃣ 바나나 동글게 썰어 올리기\n4️⃣ 블루베리 올리기\n5️⃣ 꿀 한 바퀴 두르기\n6️⃣ 그래놀라 듬뿍 올리기\n7️⃣ 바로 먹기",
+          "publicationDate": {
+            "dateTime": "2026-12-13T11:00:00",
+            "timezone": "Asia/Seoul"
+          },
+          "media": [
+            "https://devjin0403.github.io/threads-media/food_s/S27_post2_1.jpg",
+            "https://devjin0403.github.io/threads-media/food_s/S27_post2_2.jpg"
+          ],
+          "mediaAltText": [
+            null,
+            null
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "code": "S16",
+    "dish": "북엇국",
+    "date": "2026-12-13",
+    "time": "17:00",
+    "payload": {
+      "autoPublish": true,
+      "draft": false,
+      "shortener": false,
+      "saveExternalMediaFiles": true,
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "threads"
+        }
+      ],
+      "threadsData": {
+        "replyControl": "EVERYONE",
+        "shareAsInstagramStory": false,
+        "type": "POST"
+      },
+      "twitterData": {
+        "type": "POST"
+      },
+      "text": "헐 북엇국 뽀얗게 나오는 게 이거였어?\n\n황태 넣고 끓이면 국물이 맑기만 하고 맛이 얕아서 해장이 안 되더라;;\n황태를 기름에 먼저 달달 볶았더니 국물이 뽀얘짐\n남편이 회식 다음 날 두 그릇 먹고 출근함\n\n물은 볶고 나서 부어",
+      "publicationDate": {
+        "dateTime": "2026-12-13T17:00:00",
+        "timezone": "Asia/Seoul"
+      },
+      "media": [
+        "https://devjin0403.github.io/threads-media/food_s/S16_post1_1.jpg",
+        "https://devjin0403.github.io/threads-media/food_s/S16_post1_2.jpg"
+      ],
+      "mediaAltText": [
+        null,
+        null
+      ],
+      "descendants": [
+        {
+          "autoPublish": true,
+          "draft": false,
+          "shortener": false,
+          "saveExternalMediaFiles": true,
+          "firstCommentText": "",
+          "providers": [
+            {
+              "network": "threads"
+            }
+          ],
+          "threadsData": {
+            "replyControl": "EVERYONE",
+            "shareAsInstagramStory": false,
+            "type": "POST"
+          },
+          "twitterData": {
+            "type": "POST"
+          },
+          "text": "쿠팡파트너스로 수수료를 지급 받습니다.\n🐟 뽀얀 북엇국\n끓이기 전에 볶는 거 하나\n\n재료\n황태채 1줌\n무 1토막\n계란 1개\n두부 2분의 1모\n대파 1대\n다진마늘 1큰술\n국간장 1큰술\n물 1L\n참기름 2큰술\n\n🔥 식용유로 볶았을 땐 고소한 맛이 없어서 그냥 맑은 국이었음👇\nhttps://link.coupang.com/a/jfEbuQA7Jk\n\n팁\n황태채는 물에 1분만 적셔야 부드러워진다\n계란은 불 끄기 직전에 둘러야 국물이 안 탁하다\n\n레시피\n1️⃣ 황태채 물에 적셔 짜기\n2️⃣ 냄비에 참기름 두르기\n3️⃣ 황태 무 넣고 3분 볶기\n4️⃣ 물 붓고 10분 끓이기\n5️⃣ 두부 마늘 국간장 넣기\n6️⃣ 계란 풀어 두르기\n7️⃣ 대파 넣고 불 끄기",
+          "publicationDate": {
+            "dateTime": "2026-12-13T17:00:00",
+            "timezone": "Asia/Seoul"
+          },
+          "media": [
+            "https://devjin0403.github.io/threads-media/food_s/S16_post2_1.jpg",
+            "https://devjin0403.github.io/threads-media/food_s/S16_post2_2.jpg"
+          ],
+          "mediaAltText": [
+            null,
+            null
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "code": "S8",
+    "dish": "비빔면",
+    "date": "2026-12-14",
+    "time": "11:00",
+    "payload": {
+      "autoPublish": true,
+      "draft": false,
+      "shortener": false,
+      "saveExternalMediaFiles": true,
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "threads"
+        }
+      ],
+      "threadsData": {
+        "replyControl": "EVERYONE",
+        "shareAsInstagramStory": false,
+        "type": "POST"
+      },
+      "twitterData": {
+        "type": "POST"
+      },
+      "text": "비빔면 두 봉 끓이면 양념이 늘 모자랐음\n\n스프 하나로 두 개 비비면 싱겁고 고추장 섞으면 텁텁해지더라;;\n만능 양념 하나 사서 뿌렸더니 세 봉도 비빌 수 있음\n겨울인데 비빔면 땡겨서 또 먹음 ㅋㅋ\n\n남는 스프는 덤",
+      "publicationDate": {
+        "dateTime": "2026-12-14T11:00:00",
+        "timezone": "Asia/Seoul"
+      },
+      "media": [
+        "https://devjin0403.github.io/threads-media/food_s/S8_post1_1.jpg",
+        "https://devjin0403.github.io/threads-media/food_s/S8_post1_2.jpg"
+      ],
+      "mediaAltText": [
+        null,
+        null
+      ],
+      "descendants": [
+        {
+          "autoPublish": true,
+          "draft": false,
+          "shortener": false,
+          "saveExternalMediaFiles": true,
+          "firstCommentText": "",
+          "providers": [
+            {
+              "network": "threads"
+            }
+          ],
+          "threadsData": {
+            "replyControl": "EVERYONE",
+            "shareAsInstagramStory": false,
+            "type": "POST"
+          },
+          "twitterData": {
+            "type": "POST"
+          },
+          "text": "쿠팡파트너스로 수수료를 지급 받습니다.\n🍜 비빔면 양념 모자랄 때\n고추장 말고 이거 하나\n\n재료\n비빔면 2봉\n오이 2분의 1개\n삶은 계란 1개\n참기름 약간\n깨 약간\n만능비빔장 2큰술\n\n🔥 초고추장 섞어봤는데 너무 시어서 입이 오그라들었음👇\nhttps://link.coupang.com/a/jfD1TJs3Ay\n\n팁\n면은 찬물에 비벼 씻어야 쫄깃하다\n양념은 면 물기를 꽉 뺀 뒤에 넣어야 안 싱겁다\n\n레시피\n1️⃣ 면 끓는 물에 3분 삶기\n2️⃣ 찬물에 비벼 헹구기\n3️⃣ 물기 꽉 빼기\n4️⃣ 스프 비빔장 넣기\n5️⃣ 참기름 넣고 비비기\n6️⃣ 오이 채 썰어 올리기\n7️⃣ 계란 반 갈라 올리고 깨 뿌리기",
+          "publicationDate": {
+            "dateTime": "2026-12-14T11:00:00",
+            "timezone": "Asia/Seoul"
+          },
+          "media": [
+            "https://devjin0403.github.io/threads-media/food_s/S8_post2_1.jpg",
+            "https://devjin0403.github.io/threads-media/food_s/S8_post2_2.jpg"
+          ],
+          "mediaAltText": [
+            null,
+            null
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "code": "S35",
+    "dish": "고추장불고기",
+    "date": "2026-12-14",
+    "time": "17:00",
+    "payload": {
+      "autoPublish": true,
+      "draft": false,
+      "shortener": false,
+      "saveExternalMediaFiles": true,
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "threads"
+        }
+      ],
+      "threadsData": {
+        "replyControl": "EVERYONE",
+        "shareAsInstagramStory": false,
+        "type": "POST"
+      },
+      "twitterData": {
+        "type": "POST"
+      },
+      "text": "고추장불고기 하면 애들이 맵다고 물만 마셨었음\n\n고추장을 줄이면 맛이 안 나고 늘리면 맵기만 해서 그 중간이 안 잡히더라ㅠ\n양념에 새콤달콤한 청 한 숟갈 넣었더니 매운맛이 둥글어짐\n초딩 둘이 밥 리필함 ㄷㄷ\n\n설탕 대신 이거 넣어봐",
+      "publicationDate": {
+        "dateTime": "2026-12-14T17:00:00",
+        "timezone": "Asia/Seoul"
+      },
+      "media": [
+        "https://devjin0403.github.io/threads-media/food_s/S35_post1_1.jpg",
+        "https://devjin0403.github.io/threads-media/food_s/S35_post1_2.jpg"
+      ],
+      "mediaAltText": [
+        null,
+        null
+      ],
+      "descendants": [
+        {
+          "autoPublish": true,
+          "draft": false,
+          "shortener": false,
+          "saveExternalMediaFiles": true,
+          "firstCommentText": "",
+          "providers": [
+            {
+              "network": "threads"
+            }
+          ],
+          "threadsData": {
+            "replyControl": "EVERYONE",
+            "shareAsInstagramStory": false,
+            "type": "POST"
+          },
+          "twitterData": {
+            "type": "POST"
+          },
+          "text": "쿠팡파트너스로 수수료를 지급 받습니다.\n🌶 애들도 먹는 고추장불고기\n설탕 말고 청 한 숟갈\n\n재료\n돼지 앞다리살 500g\n양파 1개\n대파 1대\n고추장 2큰술\n간장 2큰술\n다진마늘 1큰술\n매실청 2큰술\n\n🔥 꿀 넣어봤는데 금방 타서 팬 바닥이 까매졌음👇\nhttps://link.coupang.com/a/jfEymw4o4y\n\n팁\n고기는 양념에 20분 재워야 속까지 밴다\n센불에 볶아야 물이 안 생긴다\n\n레시피\n1️⃣ 고추장 간장 마늘 매실청 섞기\n2️⃣ 고기에 양념 넣고 주무르기\n3️⃣ 20분 재우기\n4️⃣ 양파 대파 썰기\n5️⃣ 팬 달궈 고기 볶기\n6️⃣ 양파 넣고 3분\n7️⃣ 대파 넣고 불 끄기",
+          "publicationDate": {
+            "dateTime": "2026-12-14T17:00:00",
+            "timezone": "Asia/Seoul"
+          },
+          "media": [
+            "https://devjin0403.github.io/threads-media/food_s/S35_post2_1.jpg",
+            "https://devjin0403.github.io/threads-media/food_s/S35_post2_2.jpg"
+          ],
+          "mediaAltText": [
+            null,
+            null
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "code": "S19",
+    "dish": "고구마 그라탕",
+    "date": "2026-12-15",
+    "time": "11:00",
+    "payload": {
+      "autoPublish": true,
+      "draft": false,
+      "shortener": false,
+      "saveExternalMediaFiles": true,
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "threads"
+        }
+      ],
+      "threadsData": {
+        "replyControl": "EVERYONE",
+        "shareAsInstagramStory": false,
+        "type": "POST"
+      },
+      "twitterData": {
+        "type": "POST"
+      },
+      "text": "고구마 한 박스 사놓고 쪄먹다 지친 사람 여기\n\n쪄도 구워도 맨날 같은 맛이라 결국 싹 나서 버린 게 반이었거든;;\n으깨서 치즈 한 장 올리고 전자레인지 돌렸더니\n애들이 간식으로 또 해달라고 함 ㅋㅋ\n\n오븐 없어도 됨",
+      "publicationDate": {
+        "dateTime": "2026-12-15T11:00:00",
+        "timezone": "Asia/Seoul"
+      },
+      "media": [
+        "https://devjin0403.github.io/threads-media/food_s/S19_post1_1.jpg",
+        "https://devjin0403.github.io/threads-media/food_s/S19_post1_2.jpg"
+      ],
+      "mediaAltText": [
+        null,
+        null
+      ],
+      "descendants": [
+        {
+          "autoPublish": true,
+          "draft": false,
+          "shortener": false,
+          "saveExternalMediaFiles": true,
+          "firstCommentText": "",
+          "providers": [
+            {
+              "network": "threads"
+            }
+          ],
+          "threadsData": {
+            "replyControl": "EVERYONE",
+            "shareAsInstagramStory": false,
+            "type": "POST"
+          },
+          "twitterData": {
+            "type": "POST"
+          },
+          "text": "쿠팡파트너스로 수수료를 지급 받습니다.\n🍠 전자레인지 고구마 그라탕\n쪄먹다 지쳤으면\n\n재료\n고구마 2개\n우유 3큰술\n버터 1조각\n옥수수콘 2큰술\n모짜렐라 1줌\n체다 슬라이스 치즈 2장\n\n🔥 모짜렐라만 올렸을 땐 고구마 단맛에 묻혀서 치즈 맛이 하나도 안 났음👇\nhttps://link.coupang.com/a/jfEe57XXe8\n\n팁\n고구마는 뜨거울 때 으깨야 부드럽다\n치즈는 랩 없이 돌려야 위가 노릇하다\n\n레시피\n1️⃣ 고구마 껍질 벗겨 썰기\n2️⃣ 전자레인지 6분 익히기\n3️⃣ 버터 우유 넣고 으깨기\n4️⃣ 내열 그릇에 펴 담기\n5️⃣ 옥수수 올리기\n6️⃣ 체다 치즈 모짜렐라 올리기\n7️⃣ 전자레인지 2분 더",
+          "publicationDate": {
+            "dateTime": "2026-12-15T11:00:00",
+            "timezone": "Asia/Seoul"
+          },
+          "media": [
+            "https://devjin0403.github.io/threads-media/food_s/S19_post2_1.jpg",
+            "https://devjin0403.github.io/threads-media/food_s/S19_post2_2.jpg"
+          ],
+          "mediaAltText": [
+            null,
+            null
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "code": "S12",
+    "dish": "굴전",
+    "date": "2026-12-15",
+    "time": "17:00",
+    "payload": {
+      "autoPublish": true,
+      "draft": false,
+      "shortener": false,
+      "saveExternalMediaFiles": true,
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "threads"
+        }
+      ],
+      "threadsData": {
+        "replyControl": "EVERYONE",
+        "shareAsInstagramStory": false,
+        "type": "POST"
+      },
+      "twitterData": {
+        "type": "POST"
+      },
+      "text": "굴전 부치면 맛있는데 왜 초간장에서 다 망하나 했음\n\n간장에 식초 대충 섞으면 시큼하기만 하고 굴 맛을 다 덮더라;;\n식초를 사과식초로 바꿨더니 새콤한데 부드러움\n아빠가 굴전보다 초간장을 더 찍어 먹음 ㅋㅋ\n\n굴 제철 끝나기 전에 한 번 더",
+      "publicationDate": {
+        "dateTime": "2026-12-15T17:00:00",
+        "timezone": "Asia/Seoul"
+      },
+      "media": [
+        "https://devjin0403.github.io/threads-media/food_s/S12_post1_1.jpg",
+        "https://devjin0403.github.io/threads-media/food_s/S12_post1_2.jpg"
+      ],
+      "mediaAltText": [
+        null,
+        null
+      ],
+      "descendants": [
+        {
+          "autoPublish": true,
+          "draft": false,
+          "shortener": false,
+          "saveExternalMediaFiles": true,
+          "firstCommentText": "",
+          "providers": [
+            {
+              "network": "threads"
+            }
+          ],
+          "threadsData": {
+            "replyControl": "EVERYONE",
+            "shareAsInstagramStory": false,
+            "type": "POST"
+          },
+          "twitterData": {
+            "type": "POST"
+          },
+          "text": "쿠팡파트너스로 수수료를 지급 받습니다.\n🦪 굴전 맛 살리는 초간장\n식초 하나만 바꿈\n\n재료\n생굴 300g\n부침가루 3큰술\n계란 2개\n쪽파 약간\n간장 2큰술\n물 1큰술\n사과식초 1큰술\n\n🔥 양조식초로 했을 땐 코가 찡해서 다들 간장만 찍었음👇\nhttps://link.coupang.com/a/jfD6HJyynQ\n\n팁\n굴은 키친타월로 물기를 꼭 빼야 옷이 안 벗겨진다\n쪽파는 계란물에 섞어야 모양이 예쁘다\n\n레시피\n1️⃣ 굴 소금물에 씻어 물기 빼기\n2️⃣ 부침가루 묻히기\n3️⃣ 계란 풀고 쪽파 섞기\n4️⃣ 굴에 계란물 입히기\n5️⃣ 팬에 중약불로 앞뒤 굽기\n6️⃣ 간장 물 사과식초 섞기\n7️⃣ 굴전 초간장에 찍어 먹기",
+          "publicationDate": {
+            "dateTime": "2026-12-15T17:00:00",
+            "timezone": "Asia/Seoul"
+          },
+          "media": [
+            "https://devjin0403.github.io/threads-media/food_s/S12_post2_1.jpg",
+            "https://devjin0403.github.io/threads-media/food_s/S12_post2_2.jpg"
+          ],
+          "mediaAltText": [
+            null,
+            null
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "code": "S21",
+    "dish": "팟타이",
+    "date": "2026-12-16",
+    "time": "11:00",
+    "payload": {
+      "autoPublish": true,
+      "draft": false,
+      "shortener": false,
+      "saveExternalMediaFiles": true,
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "threads"
+        }
+      ],
+      "threadsData": {
+        "replyControl": "EVERYONE",
+        "shareAsInstagramStory": false,
+        "type": "POST"
+      },
+      "twitterData": {
+        "type": "POST"
+      },
+      "text": "태국 식당 가면 팟타이만 시키는데 집에선 한 번도 성공 못 했음\n\n간장에 설탕 넣고 볶았더니 그냥 간장 볶음면이라 실망했거든ㅠ\n소스 하나 사서 볶았더니 새콤달콤한 그 맛 그대로\n땅콩 부숴 올리니까 식당 비주얼 됨 ㄷㄷ\n\n면만 불려두면 금방",
+      "publicationDate": {
+        "dateTime": "2026-12-16T11:00:00",
+        "timezone": "Asia/Seoul"
+      },
+      "media": [
+        "https://devjin0403.github.io/threads-media/food_s/S21_post1_1.jpg",
+        "https://devjin0403.github.io/threads-media/food_s/S21_post1_2.jpg"
+      ],
+      "mediaAltText": [
+        null,
+        null
+      ],
+      "descendants": [
+        {
+          "autoPublish": true,
+          "draft": false,
+          "shortener": false,
+          "saveExternalMediaFiles": true,
+          "firstCommentText": "",
+          "providers": [
+            {
+              "network": "threads"
+            }
+          ],
+          "threadsData": {
+            "replyControl": "EVERYONE",
+            "shareAsInstagramStory": false,
+            "type": "POST"
+          },
+          "twitterData": {
+            "type": "POST"
+          },
+          "text": "쿠팡파트너스로 수수료를 지급 받습니다.\n🍤 식당 팟타이 그 새콤달콤\n간장 설탕으로는 안 됨\n\n재료\n쌀국수면 1인분\n새우 6마리\n계란 1개\n숙주 1줌\n부추 약간\n땅콩 1큰술\n팟타이소스 3큰술\n\n🔥 굴소스로 흉내 냈다가 짜장면 같은 색이 나와서 웃겼음👇\nhttps://link.coupang.com/a/jfEhuhTKi4\n\n팁\n쌀국수면은 미지근한 물에 30분 불려야 안 끊어진다\n숙주는 마지막에 넣어야 아삭하다\n\n레시피\n1️⃣ 면 미지근한 물에 30분 불리기\n2️⃣ 팬에 새우 볶기\n3️⃣ 계란 스크램블\n4️⃣ 면 넣고 소스 넣기\n5️⃣ 2분 볶기\n6️⃣ 숙주 부추 넣기\n7️⃣ 땅콩 부숴 올리기",
+          "publicationDate": {
+            "dateTime": "2026-12-16T11:00:00",
+            "timezone": "Asia/Seoul"
+          },
+          "media": [
+            "https://devjin0403.github.io/threads-media/food_s/S21_post2_1.jpg",
+            "https://devjin0403.github.io/threads-media/food_s/S21_post2_2.jpg"
+          ],
+          "mediaAltText": [
+            null,
+            null
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "code": "S29",
+    "dish": "감자국",
+    "date": "2026-12-16",
+    "time": "17:00",
+    "payload": {
+      "autoPublish": true,
+      "draft": false,
+      "shortener": false,
+      "saveExternalMediaFiles": true,
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "threads"
+        }
+      ],
+      "threadsData": {
+        "replyControl": "EVERYONE",
+        "shareAsInstagramStory": false,
+        "type": "POST"
+      },
+      "twitterData": {
+        "type": "POST"
+      },
+      "text": "감자국은 너무 쉬워서 오히려 맛 내기 어려움\n\n감자 넣고 끓였는데 국물이 그냥 감자 삶은 물 맛이라 소금만 계속 넣었거든;;\n간장을 국간장으로 바꿨더니 국물에 깊이가 생김\n남편이 어릴 때 먹던 맛이래\n\n재료 몇 개 없이 끝",
+      "publicationDate": {
+        "dateTime": "2026-12-16T17:00:00",
+        "timezone": "Asia/Seoul"
+      },
+      "media": [
+        "https://devjin0403.github.io/threads-media/food_s/S29_post1_1.jpg",
+        "https://devjin0403.github.io/threads-media/food_s/S29_post1_2.jpg"
+      ],
+      "mediaAltText": [
+        null,
+        null
+      ],
+      "descendants": [
+        {
+          "autoPublish": true,
+          "draft": false,
+          "shortener": false,
+          "saveExternalMediaFiles": true,
+          "firstCommentText": "",
+          "providers": [
+            {
+              "network": "threads"
+            }
+          ],
+          "threadsData": {
+            "replyControl": "EVERYONE",
+            "shareAsInstagramStory": false,
+            "type": "POST"
+          },
+          "twitterData": {
+            "type": "POST"
+          },
+          "text": "쿠팡파트너스로 수수료를 지급 받습니다.\n🥔 감자 삶은 물 맛 안 나는 감자국\n소금 말고 간장 하나\n\n재료\n감자 2개\n양파 2분의 1개\n대파 1대\n다진마늘 1작은술\n멸치육수 800ml\n소금 약간\n국간장 1큰술\n\n🔥 진간장으로 간했다가 국물이 갈색 되고 달아져서 버렸음👇\nhttps://link.coupang.com/a/jfEq45cpYO\n\n팁\n감자는 찬물에 담가 전분을 빼야 국물이 맑다\n감자가 반쯤 익었을 때 간해야 간이 밴다\n\n레시피\n1️⃣ 감자 반달 썰기\n2️⃣ 찬물에 10분 담그기\n3️⃣ 육수 끓이기\n4️⃣ 감자 넣고 5분\n5️⃣ 국간장 마늘 넣기\n6️⃣ 양파 넣고 5분 더\n7️⃣ 대파 넣고 소금으로 마무리",
+          "publicationDate": {
+            "dateTime": "2026-12-16T17:00:00",
+            "timezone": "Asia/Seoul"
+          },
+          "media": [
+            "https://devjin0403.github.io/threads-media/food_s/S29_post2_1.jpg",
+            "https://devjin0403.github.io/threads-media/food_s/S29_post2_2.jpg"
+          ],
+          "mediaAltText": [
+            null,
+            null
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "code": "S26",
+    "dish": "또띠아 랩",
+    "date": "2026-12-17",
+    "time": "11:00",
+    "payload": {
+      "autoPublish": true,
+      "draft": false,
+      "shortener": false,
+      "saveExternalMediaFiles": true,
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "threads"
+        }
+      ],
+      "threadsData": {
+        "replyControl": "EVERYONE",
+        "shareAsInstagramStory": false,
+        "type": "POST"
+      },
+      "twitterData": {
+        "type": "POST"
+      },
+      "text": "카페 랩 샌드위치 사 먹다가 정신 차림\n\n또띠아에 닭가슴살 채소 말아봤는데 퍽퍽해서 물 없인 못 먹겠더라ㅠ\n하얀 드레싱 듬뿍 뿌리고 말았더니\n카페 그 맛이 남 ㄷㄷ\n\n도시락으로 싸가도 안 눅눅함",
+      "publicationDate": {
+        "dateTime": "2026-12-17T11:00:00",
+        "timezone": "Asia/Seoul"
+      },
+      "media": [
+        "https://devjin0403.github.io/threads-media/food_s/S26_post1_1.jpg",
+        "https://devjin0403.github.io/threads-media/food_s/S26_post1_2.jpg"
+      ],
+      "mediaAltText": [
+        null,
+        null
+      ],
+      "descendants": [
+        {
+          "autoPublish": true,
+          "draft": false,
+          "shortener": false,
+          "saveExternalMediaFiles": true,
+          "firstCommentText": "",
+          "providers": [
+            {
+              "network": "threads"
+            }
+          ],
+          "threadsData": {
+            "replyControl": "EVERYONE",
+            "shareAsInstagramStory": false,
+            "type": "POST"
+          },
+          "twitterData": {
+            "type": "POST"
+          },
+          "text": "쿠팡파트너스로 수수료를 지급 받습니다.\n🌯 카페 랩 샌드위치 집에서\n퍽퍽할 땐 드레싱이 답\n\n재료\n또띠아 2장\n닭가슴살 1팩\n양상추 1줌\n토마토 1개\n슬라이스 치즈 2장\n랜치 드레싱 3큰술\n\n🔥 마요네즈로 했을 땐 느끼해서 반 먹고 내려놨음👇\nhttps://link.coupang.com/a/jfEntI9Qfk\n\n팁\n또띠아는 전자레인지에 10초 데워야 안 찢어진다\n양상추는 물기를 꼭 빼야 도시락이 안 눅눅하다\n\n레시피\n1️⃣ 또띠아 전자레인지 10초 데우기\n2️⃣ 닭가슴살 찢기\n3️⃣ 토마토 얇게 썰기\n4️⃣ 또띠아에 치즈 양상추 깔기\n5️⃣ 닭 토마토 올리기\n6️⃣ 랜치 드레싱 뿌리기\n7️⃣ 꽉 말아 반 자르기",
+          "publicationDate": {
+            "dateTime": "2026-12-17T11:00:00",
+            "timezone": "Asia/Seoul"
+          },
+          "media": [
+            "https://devjin0403.github.io/threads-media/food_s/S26_post2_1.jpg",
+            "https://devjin0403.github.io/threads-media/food_s/S26_post2_2.jpg"
+          ],
+          "mediaAltText": [
+            null,
+            null
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "code": "S24",
+    "dish": "짬뽕",
+    "date": "2026-12-17",
+    "time": "17:00",
+    "payload": {
+      "autoPublish": true,
+      "draft": false,
+      "shortener": false,
+      "saveExternalMediaFiles": true,
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "threads"
+        }
+      ],
+      "threadsData": {
+        "replyControl": "EVERYONE",
+        "shareAsInstagramStory": false,
+        "type": "POST"
+      },
+      "twitterData": {
+        "type": "POST"
+      },
+      "text": "짬뽕 시키면 배달비가 더 나오는 동네라 직접 함\n\n고춧가루 볶아서 해봤는데 맵기만 하고 그 진한 국물이 안 나더라ㅠ\n가루 하나 넣었더니 중국집 국물 색이랑 맛이 나옴\n해물은 냉동 모둠으로 충분함\n\n남편이 군만두 찾음 ㅋㅋ",
+      "publicationDate": {
+        "dateTime": "2026-12-17T17:00:00",
+        "timezone": "Asia/Seoul"
+      },
+      "media": [
+        "https://devjin0403.github.io/threads-media/food_s/S24_post1_1.jpg",
+        "https://devjin0403.github.io/threads-media/food_s/S24_post1_2.jpg"
+      ],
+      "mediaAltText": [
+        null,
+        null
+      ],
+      "descendants": [
+        {
+          "autoPublish": true,
+          "draft": false,
+          "shortener": false,
+          "saveExternalMediaFiles": true,
+          "firstCommentText": "",
+          "providers": [
+            {
+              "network": "threads"
+            }
+          ],
+          "threadsData": {
+            "replyControl": "EVERYONE",
+            "shareAsInstagramStory": false,
+            "type": "POST"
+          },
+          "twitterData": {
+            "type": "POST"
+          },
+          "text": "쿠팡파트너스로 수수료를 지급 받습니다.\n🍜 중국집 짬뽕 국물 집에서\n고춧가루 볶기로는 안 나옴\n\n재료\n중화면 2인분\n냉동 해물모둠 1봉\n양배추 1줌\n양파 1개\n애호박 2분의 1개\n식용유 2큰술\n물 1L\n짬뽕 분말 3큰술\n\n🔥 라면 스프 두 개 넣어봤는데 라면 국물이지 짬뽕이 아니었음👇\nhttps://link.coupang.com/a/jfEk5g0gGi\n\n팁\n채소는 센불에 볶아야 불맛이 산다\n해물은 마지막에 넣어야 안 질기다\n\n레시피\n1️⃣ 양배추 양파 애호박 채 썰기\n2️⃣ 기름 두르고 센불에 채소 볶기\n3️⃣ 물 붓기\n4️⃣ 짬뽕 분말 풀기\n5️⃣ 끓으면 해물 넣고 3분\n6️⃣ 면 따로 삶기\n7️⃣ 그릇에 면 담고 국물 붓기",
+          "publicationDate": {
+            "dateTime": "2026-12-17T17:00:00",
+            "timezone": "Asia/Seoul"
+          },
+          "media": [
+            "https://devjin0403.github.io/threads-media/food_s/S24_post2_1.jpg",
+            "https://devjin0403.github.io/threads-media/food_s/S24_post2_2.jpg"
+          ],
+          "mediaAltText": [
+            null,
+            null
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "code": "S32",
+    "dish": "팽이버섯전",
+    "date": "2026-12-18",
+    "time": "11:00",
+    "payload": {
+      "autoPublish": true,
+      "draft": false,
+      "shortener": false,
+      "saveExternalMediaFiles": true,
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "threads"
+        }
+      ],
+      "threadsData": {
+        "replyControl": "EVERYONE",
+        "shareAsInstagramStory": false,
+        "type": "POST"
+      },
+      "twitterData": {
+        "type": "POST"
+      },
+      "text": "팽이버섯 한 봉으로 반찬 하나 뚝딱 나옴\n\n부침가루로 부쳤더니 버섯에서 물 나와서 흐물흐물 다 흩어지더라;;\n가루를 전분으로 바꿨더니 가장자리가 바삭하게 붙음\n애들이 과자인 줄 알고 집어 먹음 ㅋㅋ\n\n팽이 남으면 무조건 이거",
+      "publicationDate": {
+        "dateTime": "2026-12-18T11:00:00",
+        "timezone": "Asia/Seoul"
+      },
+      "media": [
+        "https://devjin0403.github.io/threads-media/food_s/S32_post1_1.jpg",
+        "https://devjin0403.github.io/threads-media/food_s/S32_post1_2.jpg"
+      ],
+      "mediaAltText": [
+        null,
+        null
+      ],
+      "descendants": [
+        {
+          "autoPublish": true,
+          "draft": false,
+          "shortener": false,
+          "saveExternalMediaFiles": true,
+          "firstCommentText": "",
+          "providers": [
+            {
+              "network": "threads"
+            }
+          ],
+          "threadsData": {
+            "replyControl": "EVERYONE",
+            "shareAsInstagramStory": false,
+            "type": "POST"
+          },
+          "twitterData": {
+            "type": "POST"
+          },
+          "text": "쿠팡파트너스로 수수료를 지급 받습니다.\n🍄 안 흩어지는 팽이버섯전\n부침가루 말고 전분\n\n재료\n팽이버섯 1봉\n계란 2개\n쪽파 약간\n소금 약간\n식용유 넉넉히\n감자전분 2큰술\n\n🔥 밀가루로 했을 땐 질척해서 뒤집다가 다 찢어졌음👇\nhttps://link.coupang.com/a/jfEuG3TTz2\n\n팁\n팽이는 밑동을 잘라 가닥가닥 찢어야 골고루 붙는다\n얇게 펴서 구워야 바삭하다\n\n레시피\n1️⃣ 팽이 밑동 자르기\n2️⃣ 가닥가닥 찢기\n3️⃣ 감자전분 넣고 버무리기\n4️⃣ 계란 소금 쪽파 넣어 섞기\n5️⃣ 팬에 기름 넉넉히 두르기\n6️⃣ 얇게 펴서 중불에 굽기\n7️⃣ 뒤집어 노릇하게 굽기",
+          "publicationDate": {
+            "dateTime": "2026-12-18T11:00:00",
+            "timezone": "Asia/Seoul"
+          },
+          "media": [
+            "https://devjin0403.github.io/threads-media/food_s/S32_post2_1.jpg",
+            "https://devjin0403.github.io/threads-media/food_s/S32_post2_2.jpg"
+          ],
+          "mediaAltText": [
+            null,
+            null
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "code": "S11",
+    "dish": "콩나물밥",
+    "date": "2026-12-18",
+    "time": "17:00",
+    "payload": {
+      "autoPublish": true,
+      "draft": false,
+      "shortener": false,
+      "saveExternalMediaFiles": true,
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "threads"
+        }
+      ],
+      "threadsData": {
+        "replyControl": "EVERYONE",
+        "shareAsInstagramStory": false,
+        "type": "POST"
+      },
+      "twitterData": {
+        "type": "POST"
+      },
+      "text": "콩나물밥은 양념장이 전부인데 맨날 간장 짠맛만 났음\n\n진간장에 파 썰어 넣으면 짜기만 하고 비비면 밥이 갈색으로 짜지더라ㅠ\n양념 간장 하나로 바꿨더니 달큰하고 덜 짬\n식구들이 콩나물밥 또 하냐는 소리를 안 함\n\n냄비 하나로 끝",
+      "publicationDate": {
+        "dateTime": "2026-12-18T17:00:00",
+        "timezone": "Asia/Seoul"
+      },
+      "media": [
+        "https://devjin0403.github.io/threads-media/food_s/S11_post1_1.jpg",
+        "https://devjin0403.github.io/threads-media/food_s/S11_post1_2.jpg"
+      ],
+      "mediaAltText": [
+        null,
+        null
+      ],
+      "descendants": [
+        {
+          "autoPublish": true,
+          "draft": false,
+          "shortener": false,
+          "saveExternalMediaFiles": true,
+          "firstCommentText": "",
+          "providers": [
+            {
+              "network": "threads"
+            }
+          ],
+          "threadsData": {
+            "replyControl": "EVERYONE",
+            "shareAsInstagramStory": false,
+            "type": "POST"
+          },
+          "twitterData": {
+            "type": "POST"
+          },
+          "text": "쿠팡파트너스로 수수료를 지급 받습니다.\n🌱 콩나물밥 양념장\n진간장 말고 맛간장\n\n재료\n쌀 2컵\n콩나물 1봉\n다진 소고기 100g\n물 2컵\n쪽파 약간\n고춧가루 1작은술\n참기름 1큰술\n맛간장 4큰술\n\n🔥 진간장에 물 타서 덜 짜게 해봤는데 이번엔 싱겁기만 했음👇\nhttps://link.coupang.com/a/jfD5vhxG8G\n\n팁\n콩나물은 뚜껑을 끝까지 열지 말아야 비린내가 안 난다\n물은 평소보다 조금 적게 잡아야 질지 않다\n\n레시피\n1️⃣ 쌀 씻어 30분 불리기\n2️⃣ 냄비에 쌀 소고기 담기\n3️⃣ 콩나물 올리기\n4️⃣ 물 붓고 뚜껑 덮기\n5️⃣ 센불 끓으면 약불 15분\n6️⃣ 맛간장 쪽파 고춧가루 참기름 섞기\n7️⃣ 밥 섞어 양념장에 비비기",
+          "publicationDate": {
+            "dateTime": "2026-12-18T17:00:00",
+            "timezone": "Asia/Seoul"
+          },
+          "media": [
+            "https://devjin0403.github.io/threads-media/food_s/S11_post2_1.jpg",
+            "https://devjin0403.github.io/threads-media/food_s/S11_post2_2.jpg"
+          ],
+          "mediaAltText": [
+            null,
+            null
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "code": "S18",
+    "dish": "핫초코",
+    "date": "2026-12-19",
+    "time": "11:00",
+    "payload": {
+      "autoPublish": true,
+      "draft": false,
+      "shortener": false,
+      "saveExternalMediaFiles": true,
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "threads"
+        }
+      ],
+      "threadsData": {
+        "replyControl": "EVERYONE",
+        "shareAsInstagramStory": false,
+        "type": "POST"
+      },
+      "twitterData": {
+        "type": "POST"
+      },
+      "text": "핫초코 믹스 타 먹다가 성분표 보고 그만둠\n\n믹스는 달기만 하고 금방 질려서 반은 남겼었거든;;\n우유 데워서 진한 가루 한 숟갈 풀었더니 카페 핫초코 맛\n애들이랑 마시멜로 올려서 주말 아침 시작함\n\n전자레인지면 2분",
+      "publicationDate": {
+        "dateTime": "2026-12-19T11:00:00",
+        "timezone": "Asia/Seoul"
+      },
+      "media": [
+        "https://devjin0403.github.io/threads-media/food_s/S18_post1_1.jpg",
+        "https://devjin0403.github.io/threads-media/food_s/S18_post1_2.jpg"
+      ],
+      "mediaAltText": [
+        null,
+        null
+      ],
+      "descendants": [
+        {
+          "autoPublish": true,
+          "draft": false,
+          "shortener": false,
+          "saveExternalMediaFiles": true,
+          "firstCommentText": "",
+          "providers": [
+            {
+              "network": "threads"
+            }
+          ],
+          "threadsData": {
+            "replyControl": "EVERYONE",
+            "shareAsInstagramStory": false,
+            "type": "POST"
+          },
+          "twitterData": {
+            "type": "POST"
+          },
+          "text": "쿠팡파트너스로 수수료를 지급 받습니다.\n☕ 카페 핫초코 집에서\n믹스 말고 진한 가루\n\n재료\n우유 250ml\n설탕 1큰술\n소금 한 꼬집\n마시멜로 약간\n코코아파우더 2큰술\n\n🔥 초콜릿 녹여서 해봤는데 바닥에 덩어리가 가라앉아서 마시다 막혔음👇\nhttps://link.coupang.com/a/jfEdTD54ea\n\n팁\n가루는 우유 조금에 먼저 개야 안 뭉친다\n소금 한 꼬집이 단맛을 살린다\n\n레시피\n1️⃣ 컵에 코코아 설탕 넣기\n2️⃣ 우유 두 숟갈 넣고 개기\n3️⃣ 나머지 우유 붓기\n4️⃣ 전자레인지 1분\n5️⃣ 저어서 1분 더\n6️⃣ 소금 한 꼬집 넣기\n7️⃣ 마시멜로 올리기",
+          "publicationDate": {
+            "dateTime": "2026-12-19T11:00:00",
+            "timezone": "Asia/Seoul"
+          },
+          "media": [
+            "https://devjin0403.github.io/threads-media/food_s/S18_post2_1.jpg",
+            "https://devjin0403.github.io/threads-media/food_s/S18_post2_2.jpg"
+          ],
+          "mediaAltText": [
+            null,
+            null
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "code": "S17",
+    "dish": "깐풍기",
+    "date": "2026-12-19",
+    "time": "17:00",
+    "payload": {
+      "autoPublish": true,
+      "draft": false,
+      "shortener": false,
+      "saveExternalMediaFiles": true,
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "threads"
+        }
+      ],
+      "threadsData": {
+        "replyControl": "EVERYONE",
+        "shareAsInstagramStory": false,
+        "type": "POST"
+      },
+      "twitterData": {
+        "type": "POST"
+      },
+      "text": "집에서 한 깐풍기를 남편이 배달인 줄 앎\n\n닭 튀기는 건 되는데 소스가 늘 간장 볶음 맛이라 아쉬웠거든ㅠ\n소스 하나 사서 볶아 버무렸더니 새콤매콤한 중국집 맛\n맥주 꺼내는 소리 들림 ㅋㅋ\n\n튀기기 싫으면 에어프라이어",
+      "publicationDate": {
+        "dateTime": "2026-12-19T17:00:00",
+        "timezone": "Asia/Seoul"
+      },
+      "media": [
+        "https://devjin0403.github.io/threads-media/food_s/S17_post1_1.jpg",
+        "https://devjin0403.github.io/threads-media/food_s/S17_post1_2.jpg"
+      ],
+      "mediaAltText": [
+        null,
+        null
+      ],
+      "descendants": [
+        {
+          "autoPublish": true,
+          "draft": false,
+          "shortener": false,
+          "saveExternalMediaFiles": true,
+          "firstCommentText": "",
+          "providers": [
+            {
+              "network": "threads"
+            }
+          ],
+          "threadsData": {
+            "replyControl": "EVERYONE",
+            "shareAsInstagramStory": false,
+            "type": "POST"
+          },
+          "twitterData": {
+            "type": "POST"
+          },
+          "text": "쿠팡파트너스로 수수료를 지급 받습니다.\n🍗 중국집 깐풍기 소스\n간장 설탕으로는 안 나옴\n\n재료\n닭다리살 400g\n감자전분 4큰술\n홍고추 1개\n대파 1대\n다진마늘 1큰술\n식용유 넉넉히\n깐풍소스 4큰술\n\n🔥 케첩 간장으로 만들어봤는데 양념치킨 맛이 나서 깐풍기가 아니었음👇\nhttps://link.coupang.com/a/jfEcGWUiWW\n\n팁\n전분은 두 번 묻혀야 소스를 버무려도 바삭하다\n소스는 불 끄고 버무려야 눅눅해지지 않는다\n\n레시피\n1️⃣ 닭다리살 한입 크기로 자르기\n2️⃣ 전분 두 번 묻히기\n3️⃣ 기름에 노릇하게 튀기기\n4️⃣ 팬에 마늘 고추 대파 볶기\n5️⃣ 깐풍소스 넣고 끓이기\n6️⃣ 불 끄고 닭 넣기\n7️⃣ 재빨리 버무리기",
+          "publicationDate": {
+            "dateTime": "2026-12-19T17:00:00",
+            "timezone": "Asia/Seoul"
+          },
+          "media": [
+            "https://devjin0403.github.io/threads-media/food_s/S17_post2_1.jpg",
+            "https://devjin0403.github.io/threads-media/food_s/S17_post2_2.jpg"
+          ],
+          "mediaAltText": [
+            null,
+            null
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "code": "S28",
+    "dish": "도라지무침",
+    "date": "2026-12-20",
+    "time": "11:00",
+    "payload": {
+      "autoPublish": true,
+      "draft": false,
+      "shortener": false,
+      "saveExternalMediaFiles": true,
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "threads"
+        }
+      ],
+      "threadsData": {
+        "replyControl": "EVERYONE",
+        "shareAsInstagramStory": false,
+        "type": "POST"
+      },
+      "twitterData": {
+        "type": "POST"
+      },
+      "text": "도라지무침 쓴맛 때문에 애들이 한 번도 안 먹었었음\n\n소금에 박박 문질러도 쓴맛이 남고 고추장 양념은 텁텁하더라;;\n초고추장으로 새콤하게 무쳤더니 쓴맛이 안 느껴짐\n감기 기운 있던 남편이 한 접시 다 먹음 ㄷㄷ\n\n불 쓸 일 없음",
+      "publicationDate": {
+        "dateTime": "2026-12-20T11:00:00",
+        "timezone": "Asia/Seoul"
+      },
+      "media": [
+        "https://devjin0403.github.io/threads-media/food_s/S28_post1_1.jpg",
+        "https://devjin0403.github.io/threads-media/food_s/S28_post1_2.jpg"
+      ],
+      "mediaAltText": [
+        null,
+        null
+      ],
+      "descendants": [
+        {
+          "autoPublish": true,
+          "draft": false,
+          "shortener": false,
+          "saveExternalMediaFiles": true,
+          "firstCommentText": "",
+          "providers": [
+            {
+              "network": "threads"
+            }
+          ],
+          "threadsData": {
+            "replyControl": "EVERYONE",
+            "shareAsInstagramStory": false,
+            "type": "POST"
+          },
+          "twitterData": {
+            "type": "POST"
+          },
+          "text": "쿠팡파트너스로 수수료를 지급 받습니다.\n🌿 쓴맛 안 나는 도라지무침\n고추장 말고 새콤하게\n\n재료\n도라지 200g\n오이 2분의 1개\n소금 1큰술\n설탕 1작은술\n다진마늘 1작은술\n깨 약간\n초고추장 3큰술\n\n🔥 고추장에 식초 섞어 했는데 식초 냄새만 둥둥 떠서 실패함👇\nhttps://link.coupang.com/a/jfEpSsXZ3k\n\n팁\n도라지는 소금에 주물러 10분 둬야 쓴맛이 빠진다\n먹기 직전에 무쳐야 물이 안 생긴다\n\n레시피\n1️⃣ 도라지 가늘게 찢기\n2️⃣ 소금 넣고 박박 주무르기\n3️⃣ 10분 뒤 찬물에 헹구기\n4️⃣ 물기 꽉 짜기\n5️⃣ 오이 채 썰기\n6️⃣ 초고추장 설탕 마늘 넣고 무치기\n7️⃣ 깨 뿌리기",
+          "publicationDate": {
+            "dateTime": "2026-12-20T11:00:00",
+            "timezone": "Asia/Seoul"
+          },
+          "media": [
+            "https://devjin0403.github.io/threads-media/food_s/S28_post2_1.jpg",
+            "https://devjin0403.github.io/threads-media/food_s/S28_post2_2.jpg"
+          ],
+          "mediaAltText": [
+            null,
+            null
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "code": "S37",
+    "dish": "대구탕",
+    "date": "2026-12-20",
+    "time": "17:00",
+    "payload": {
+      "autoPublish": true,
+      "draft": false,
+      "shortener": false,
+      "saveExternalMediaFiles": true,
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "threads"
+        }
+      ],
+      "threadsData": {
+        "replyControl": "EVERYONE",
+        "shareAsInstagramStory": false,
+        "type": "POST"
+      },
+      "twitterData": {
+        "type": "POST"
+      },
+      "text": "생선 매운탕은 식당 가야 하는 줄 알았음\n\n집에서 끓이면 국물이 비리고 따로 놀아서 생선만 건져 먹었거든ㅠ\n육수 알약 하나 넣었더니 국물이 순식간에 깊어짐\n아빠가 소주 찾음 ㅋㅋ\n\n육수 따로 안 내도 됨",
+      "publicationDate": {
+        "dateTime": "2026-12-20T17:00:00",
+        "timezone": "Asia/Seoul"
+      },
+      "media": [
+        "https://devjin0403.github.io/threads-media/food_s/S37_post1_1.jpg",
+        "https://devjin0403.github.io/threads-media/food_s/S37_post1_2.jpg"
+      ],
+      "mediaAltText": [
+        null,
+        null
+      ],
+      "descendants": [
+        {
+          "autoPublish": true,
+          "draft": false,
+          "shortener": false,
+          "saveExternalMediaFiles": true,
+          "firstCommentText": "",
+          "providers": [
+            {
+              "network": "threads"
+            }
+          ],
+          "threadsData": {
+            "replyControl": "EVERYONE",
+            "shareAsInstagramStory": false,
+            "type": "POST"
+          },
+          "twitterData": {
+            "type": "POST"
+          },
+          "text": "쿠팡파트너스로 수수료를 지급 받습니다.\n🐟 비린내 없는 대구탕\n육수 내지 말고 하나만\n\n재료\n손질 대구 1팩\n무 1토막\n콩나물 1줌\n미나리 1줌\n고춧가루 2큰술\n다진마늘 1큰술\n국간장 1큰술\n물 1L\n코인육수 2알\n\n🔥 맹물로 끓인 날은 고춧가루를 아무리 넣어도 비린내가 안 잡혔음👇\nhttps://link.coupang.com/a/jfEANzLHEW\n\n팁\n대구는 끓는 물에 넣어야 살이 안 부서진다\n미나리는 불 끄기 직전에 넣어야 향이 산다\n\n레시피\n1️⃣ 무 나박 썰기\n2️⃣ 물에 코인육수 무 넣고 끓이기\n3️⃣ 고춧가루 마늘 국간장 풀기\n4️⃣ 끓으면 대구 넣기\n5️⃣ 콩나물 넣고 7분\n6️⃣ 거품 걷기\n7️⃣ 미나리 올리고 불 끄기",
+          "publicationDate": {
+            "dateTime": "2026-12-20T17:00:00",
+            "timezone": "Asia/Seoul"
+          },
+          "media": [
+            "https://devjin0403.github.io/threads-media/food_s/S37_post2_1.jpg",
+            "https://devjin0403.github.io/threads-media/food_s/S37_post2_2.jpg"
+          ],
+          "mediaAltText": [
+            null,
+            null
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "code": "S38",
+    "dish": "무 스테이크",
+    "date": "2026-12-21",
+    "time": "11:00",
+    "payload": {
+      "autoPublish": true,
+      "draft": false,
+      "shortener": false,
+      "saveExternalMediaFiles": true,
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "threads"
+        }
+      ],
+      "threadsData": {
+        "replyControl": "EVERYONE",
+        "shareAsInstagramStory": false,
+        "type": "POST"
+      },
+      "twitterData": {
+        "type": "POST"
+      },
+      "text": "무 하나 사면 반은 꼭 버리게 됨\n\n국 끓이고 남은 무는 맨날 냉장고에서 물러서 버렸거든ㅠ\n두껍게 썰어 버터에 구웠더니 겉은 노릇 속은 촉촉\n고기 없이 스테이크 먹은 기분 ㄷㄷ\n\n고기는 아닌데 자꾸 손이 감",
+      "publicationDate": {
+        "dateTime": "2026-12-21T11:00:00",
+        "timezone": "Asia/Seoul"
+      },
+      "media": [
+        "https://devjin0403.github.io/threads-media/food_s/S38_post1_1.jpg",
+        "https://devjin0403.github.io/threads-media/food_s/S38_post1_2.jpg"
+      ],
+      "mediaAltText": [
+        null,
+        null
+      ],
+      "descendants": [
+        {
+          "autoPublish": true,
+          "draft": false,
+          "shortener": false,
+          "saveExternalMediaFiles": true,
+          "firstCommentText": "",
+          "providers": [
+            {
+              "network": "threads"
+            }
+          ],
+          "threadsData": {
+            "replyControl": "EVERYONE",
+            "shareAsInstagramStory": false,
+            "type": "POST"
+          },
+          "twitterData": {
+            "type": "POST"
+          },
+          "text": "쿠팡파트너스로 수수료를 지급 받습니다.\n🥢 남는 무로 무 스테이크\n버터에 굽기만 하면 됨\n\n재료\n무 1토막\n간장 1큰술\n올리고당 1큰술\n물 3큰술\n후추 약간\n가염버터 2조각\n\n🔥 식용유에 구웠을 땐 그냥 무 구이였는데 버터로 바꾸니까 고깃집 냄새 났음👇\nhttps://link.coupang.com/a/jfEB0sYBdk\n\n팁\n무는 전자레인지에 먼저 익혀야 속까지 부드럽다\n칼집을 내야 양념이 속까지 밴다\n\n레시피\n1️⃣ 무 2cm 두께로 썰기\n2️⃣ 칼집 격자로 내기\n3️⃣ 전자레인지 4분 익히기\n4️⃣ 팬에 버터 녹이기\n5️⃣ 앞뒤 노릇하게 굽기\n6️⃣ 간장 올리고당 물 넣고 졸이기\n7️⃣ 후추 뿌려 마무리",
+          "publicationDate": {
+            "dateTime": "2026-12-21T11:00:00",
+            "timezone": "Asia/Seoul"
+          },
+          "media": [
+            "https://devjin0403.github.io/threads-media/food_s/S38_post2_1.jpg",
+            "https://devjin0403.github.io/threads-media/food_s/S38_post2_2.jpg"
+          ],
+          "mediaAltText": [
+            null,
+            null
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "code": "S34",
+    "dish": "낙지볶음",
+    "date": "2026-12-21",
+    "time": "17:00",
+    "payload": {
+      "autoPublish": true,
+      "draft": false,
+      "shortener": false,
+      "saveExternalMediaFiles": true,
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "threads"
+        }
+      ],
+      "threadsData": {
+        "replyControl": "EVERYONE",
+        "shareAsInstagramStory": false,
+        "type": "POST"
+      },
+      "twitterData": {
+        "type": "POST"
+      },
+      "text": "무교동 낙지볶음 매운맛은 고춧가루가 달랐음\n\n고추장만 넣으면 맵기만 텁텁하고 그 깔끔하게 화끈한 맛이 안 나더라;;\n고춧가루를 청양으로 바꿨더니 땀 나는데 숟가락이 안 멈춤\n남편이랑 콩나물 깔고 둘이 다 먹음\n\n맵찔이는 반만 넣어",
+      "publicationDate": {
+        "dateTime": "2026-12-21T17:00:00",
+        "timezone": "Asia/Seoul"
+      },
+      "media": [
+        "https://devjin0403.github.io/threads-media/food_s/S34_post1_1.jpg",
+        "https://devjin0403.github.io/threads-media/food_s/S34_post1_2.jpg"
+      ],
+      "mediaAltText": [
+        null,
+        null
+      ],
+      "descendants": [
+        {
+          "autoPublish": true,
+          "draft": false,
+          "shortener": false,
+          "saveExternalMediaFiles": true,
+          "firstCommentText": "",
+          "providers": [
+            {
+              "network": "threads"
+            }
+          ],
+          "threadsData": {
+            "replyControl": "EVERYONE",
+            "shareAsInstagramStory": false,
+            "type": "POST"
+          },
+          "twitterData": {
+            "type": "POST"
+          },
+          "text": "쿠팡파트너스로 수수료를 지급 받습니다.\n🐙 깔끔하게 매운 낙지볶음\n고춧가루 하나만 바꿈\n\n재료\n손질 낙지 2마리\n양파 1개\n대파 1대\n당근 약간\n고추장 1큰술\n간장 2큰술\n설탕 1큰술\n다진마늘 1큰술\n참기름 약간\n청양고춧가루 1큰술\n\n🔥 청양고추를 썰어 넣었을 땐 매운 게 한 입씩 복불복이라 애들이 놀랐음👇\nhttps://link.coupang.com/a/jfEw6G7hVA\n\n팁\n낙지는 밀가루로 주물러 씻어야 뻘이 빠진다\n센불에 짧게 볶아야 질기지 않다\n\n레시피\n1️⃣ 낙지 밀가루로 주물러 씻기\n2️⃣ 끓는 물에 10초 데치기\n3️⃣ 먹기 좋게 자르기\n4️⃣ 양념 재료 섞기\n5️⃣ 팬에 채소 볶기\n6️⃣ 낙지 양념 넣고 센불 2분\n7️⃣ 불 끄고 참기름 두르기",
+          "publicationDate": {
+            "dateTime": "2026-12-21T17:00:00",
+            "timezone": "Asia/Seoul"
+          },
+          "media": [
+            "https://devjin0403.github.io/threads-media/food_s/S34_post2_1.jpg",
+            "https://devjin0403.github.io/threads-media/food_s/S34_post2_2.jpg"
+          ],
+          "mediaAltText": [
+            null,
+            null
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "code": "S2",
+    "dish": "동지팥죽",
+    "date": "2026-12-22",
+    "time": "11:00",
+    "payload": {
+      "autoPublish": true,
+      "draft": false,
+      "shortener": false,
+      "saveExternalMediaFiles": true,
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "threads"
+        }
+      ],
+      "threadsData": {
+        "replyControl": "EVERYONE",
+        "shareAsInstagramStory": false,
+        "type": "POST"
+      },
+      "twitterData": {
+        "type": "POST"
+      },
+      "text": "오늘 동지인데 팥죽 사러 줄 서지 마\n\n팥 불리고 삶고 거르는 게 하루 일이라 매년 사 먹었었거든ㅠ\n삶아 나온 팥 하나로 끓였더니 30분이면 끝\n새알 빚는 건 애들 시켰음 ㅋㅋ\n\n내년에도 이렇게 함",
+      "publicationDate": {
+        "dateTime": "2026-12-22T11:00:00",
+        "timezone": "Asia/Seoul"
+      },
+      "media": [
+        "https://devjin0403.github.io/threads-media/food_s/S2_post1_1.jpg",
+        "https://devjin0403.github.io/threads-media/food_s/S2_post1_2.jpg"
+      ],
+      "mediaAltText": [
+        null,
+        null
+      ],
+      "descendants": [
+        {
+          "autoPublish": true,
+          "draft": false,
+          "shortener": false,
+          "saveExternalMediaFiles": true,
+          "firstCommentText": "",
+          "providers": [
+            {
+              "network": "threads"
+            }
+          ],
+          "threadsData": {
+            "replyControl": "EVERYONE",
+            "shareAsInstagramStory": false,
+            "type": "POST"
+          },
+          "twitterData": {
+            "type": "POST"
+          },
+          "text": "쿠팡파트너스로 수수료를 지급 받습니다.\n🥣 30분 동지팥죽\n팥 삶는 거 건너뜀\n\n재료\n찹쌀가루 1컵\n뜨거운 물 약간\n물 600ml\n소금 약간\n설탕 약간\n통단팥 1캔\n\n🔥 팥 직접 삶은 해엔 덜 퍼져서 거칠었는데 이게 훨씬 부드러웠음👇\nhttps://link.coupang.com/a/jfDUHpbGpw\n\n팁\n새알은 뜨거운 물로 익반죽해야 안 갈라진다\n죽은 바닥이 눌지 않게 계속 저어야 한다\n\n레시피\n1️⃣ 찹쌀가루에 뜨거운 물 넣어 익반죽\n2️⃣ 동그랗게 새알 빚기\n3️⃣ 냄비에 팥 물 넣고 끓이기\n4️⃣ 찹쌀가루 조금 풀어 농도 맞추기\n5️⃣ 새알 넣기\n6️⃣ 떠오르면 2분 더 끓이기\n7️⃣ 소금 설탕으로 간하기",
+          "publicationDate": {
+            "dateTime": "2026-12-22T11:00:00",
+            "timezone": "Asia/Seoul"
+          },
+          "media": [
+            "https://devjin0403.github.io/threads-media/food_s/S2_post2_1.jpg",
+            "https://devjin0403.github.io/threads-media/food_s/S2_post2_2.jpg"
+          ],
+          "mediaAltText": [
+            null,
+            null
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "code": "S30",
+    "dish": "우엉조림",
+    "date": "2026-12-22",
+    "time": "17:00",
+    "payload": {
+      "autoPublish": true,
+      "draft": false,
+      "shortener": false,
+      "saveExternalMediaFiles": true,
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "threads"
+        }
+      ],
+      "threadsData": {
+        "replyControl": "EVERYONE",
+        "shareAsInstagramStory": false,
+        "type": "POST"
+      },
+      "twitterData": {
+        "type": "POST"
+      },
+      "text": "김밥집 우엉조림 반짝반짝한 거 집에선 왜 안 되나 했음\n\n간장 설탕 넣고 졸이면 색이 칙칙하고 질겨서 김밥에 넣기도 애매하더라;;\n설탕을 흑설탕으로 바꿨더니 윤기 나고 쫀득해짐\n애들이 김밥 안 싸도 반찬으로 집어먹음\n\n한 번 해두면 일주일 감",
+      "publicationDate": {
+        "dateTime": "2026-12-22T17:00:00",
+        "timezone": "Asia/Seoul"
+      },
+      "media": [
+        "https://devjin0403.github.io/threads-media/food_s/S30_post1_1.jpg",
+        "https://devjin0403.github.io/threads-media/food_s/S30_post1_2.jpg"
+      ],
+      "mediaAltText": [
+        null,
+        null
+      ],
+      "descendants": [
+        {
+          "autoPublish": true,
+          "draft": false,
+          "shortener": false,
+          "saveExternalMediaFiles": true,
+          "firstCommentText": "",
+          "providers": [
+            {
+              "network": "threads"
+            }
+          ],
+          "threadsData": {
+            "replyControl": "EVERYONE",
+            "shareAsInstagramStory": false,
+            "type": "POST"
+          },
+          "twitterData": {
+            "type": "POST"
+          },
+          "text": "쿠팡파트너스로 수수료를 지급 받습니다.\n🥢 김밥집 우엉조림 윤기\n흰설탕 말고 이거\n\n재료\n우엉 1봉\n간장 3큰술\n물 1컵\n식용유 1큰술\n물엿 1큰술\n깨 약간\n흑설탕 2큰술\n\n🔥 올리고당만 넣었을 땐 윤기는 나는데 맛이 비어 있었음👇\nhttps://link.coupang.com/a/jfEsiG5fjg\n\n팁\n우엉은 식초물에 담가야 갈변이 안 된다\n물이 거의 없어질 때까지 졸여야 쫀득하다\n\n레시피\n1️⃣ 우엉 채 썰기\n2️⃣ 식초물에 10분 담그기\n3️⃣ 팬에 기름 두르고 볶기\n4️⃣ 간장 물 흑설탕 넣기\n5️⃣ 중약불에 졸이기\n6️⃣ 물엿 넣고 윤기 내기\n7️⃣ 깨 뿌리기",
+          "publicationDate": {
+            "dateTime": "2026-12-22T17:00:00",
+            "timezone": "Asia/Seoul"
+          },
+          "media": [
+            "https://devjin0403.github.io/threads-media/food_s/S30_post2_1.jpg",
+            "https://devjin0403.github.io/threads-media/food_s/S30_post2_2.jpg"
+          ],
+          "mediaAltText": [
+            null,
+            null
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "code": "S39",
+    "dish": "감자수프",
+    "date": "2026-12-23",
+    "time": "11:00",
+    "payload": {
+      "autoPublish": true,
+      "draft": false,
+      "shortener": false,
+      "saveExternalMediaFiles": true,
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "threads"
+        }
+      ],
+      "threadsData": {
+        "replyControl": "EVERYONE",
+        "shareAsInstagramStory": false,
+        "type": "POST"
+      },
+      "twitterData": {
+        "type": "POST"
+      },
+      "text": "추운 날 아침 감자수프 한 그릇이면 하루가 따뜻함\n\n감자 우유로만 끓이면 묽고 감자 맛만 나서 애들이 빵만 찍어 먹었거든ㅠ\n마지막에 하얀 거 한 바퀴 둘렀더니 레스토랑 수프 됨\n식빵 한 봉 다 찍어 먹음 ㅋㅋ\n\n믹서 없으면 으깨기만 해",
+      "publicationDate": {
+        "dateTime": "2026-12-23T11:00:00",
+        "timezone": "Asia/Seoul"
+      },
+      "media": [
+        "https://devjin0403.github.io/threads-media/food_s/S39_post1_1.jpg",
+        "https://devjin0403.github.io/threads-media/food_s/S39_post1_2.jpg"
+      ],
+      "mediaAltText": [
+        null,
+        null
+      ],
+      "descendants": [
+        {
+          "autoPublish": true,
+          "draft": false,
+          "shortener": false,
+          "saveExternalMediaFiles": true,
+          "firstCommentText": "",
+          "providers": [
+            {
+              "network": "threads"
+            }
+          ],
+          "threadsData": {
+            "replyControl": "EVERYONE",
+            "shareAsInstagramStory": false,
+            "type": "POST"
+          },
+          "twitterData": {
+            "type": "POST"
+          },
+          "text": "쿠팡파트너스로 수수료를 지급 받습니다.\n🥔 레스토랑 감자수프\n우유만으론 묽음\n\n재료\n감자 2개\n양파 2분의 1개\n버터 1조각\n우유 300ml\n소금 약간\n후추 약간\n생크림 100ml\n\n🔥 우유를 더 넣어봤는데 더 묽어지기만 해서 국이 됐음👇\nhttps://link.coupang.com/a/jfEDdlCivA\n\n팁\n감자는 얇게 썰어야 빨리 익는다\n생크림은 불 끄기 직전에 넣어야 분리되지 않는다\n\n레시피\n1️⃣ 감자 양파 얇게 썰기\n2️⃣ 냄비에 버터 녹여 양파 볶기\n3️⃣ 감자 넣고 물 조금 넣어 익히기\n4️⃣ 포크로 곱게 으깨기\n5️⃣ 우유 붓고 약불로 끓이기\n6️⃣ 생크림 넣고 저어주기\n7️⃣ 소금 후추로 간하기",
+          "publicationDate": {
+            "dateTime": "2026-12-23T11:00:00",
+            "timezone": "Asia/Seoul"
+          },
+          "media": [
+            "https://devjin0403.github.io/threads-media/food_s/S39_post2_1.jpg",
+            "https://devjin0403.github.io/threads-media/food_s/S39_post2_2.jpg"
+          ],
+          "mediaAltText": [
+            null,
+            null
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "code": "S25",
+    "dish": "하이라이스",
+    "date": "2026-12-23",
+    "time": "17:00",
+    "payload": {
+      "autoPublish": true,
+      "draft": false,
+      "shortener": false,
+      "saveExternalMediaFiles": true,
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "threads"
+        }
+      ],
+      "threadsData": {
+        "replyControl": "EVERYONE",
+        "shareAsInstagramStory": false,
+        "type": "POST"
+      },
+      "twitterData": {
+        "type": "POST"
+      },
+      "text": "카레 지겨울 때 이거 해봐\n\n맨날 카레만 하니까 애들이 또 카레냐고 숟가락 들기 전부터 한숨 쉬더라ㅠ\n같은 재료에 갈색 가루로 바꿨을 뿐인데 경양식집 맛\n아들이 이게 더 좋대 ㄷㄷ\n\n재료는 카레랑 똑같음",
+      "publicationDate": {
+        "dateTime": "2026-12-23T17:00:00",
+        "timezone": "Asia/Seoul"
+      },
+      "media": [
+        "https://devjin0403.github.io/threads-media/food_s/S25_post1_1.jpg",
+        "https://devjin0403.github.io/threads-media/food_s/S25_post1_2.jpg"
+      ],
+      "mediaAltText": [
+        null,
+        null
+      ],
+      "descendants": [
+        {
+          "autoPublish": true,
+          "draft": false,
+          "shortener": false,
+          "saveExternalMediaFiles": true,
+          "firstCommentText": "",
+          "providers": [
+            {
+              "network": "threads"
+            }
+          ],
+          "threadsData": {
+            "replyControl": "EVERYONE",
+            "shareAsInstagramStory": false,
+            "type": "POST"
+          },
+          "twitterData": {
+            "type": "POST"
+          },
+          "text": "쿠팡파트너스로 수수료를 지급 받습니다.\n🍛 카레 지겨울 때 하이라이스\n재료는 그대로 가루만 바꿈\n\n재료\n소고기 200g\n양파 2개\n양송이 5개\n버터 1조각\n물 600ml\n하이라이스 분말 1봉\n\n🔥 케첩에 간장 섞어 흉내 냈는데 떡볶이 국물 맛이 나서 망했음👇\nhttps://link.coupang.com/a/jfEmhzZpWm\n\n팁\n양파는 갈색이 될 때까지 볶아야 단맛이 난다\n가루는 불을 끄고 풀어야 안 뭉친다\n\n레시피\n1️⃣ 양파 채 썰기\n2️⃣ 버터에 양파 갈색 될 때까지 볶기\n3️⃣ 소고기 양송이 넣고 볶기\n4️⃣ 물 붓고 10분 끓이기\n5️⃣ 불 끄고 분말 풀기\n6️⃣ 약불에 5분 저으며 끓이기\n7️⃣ 밥 위에 붓기",
+          "publicationDate": {
+            "dateTime": "2026-12-23T17:00:00",
+            "timezone": "Asia/Seoul"
+          },
+          "media": [
+            "https://devjin0403.github.io/threads-media/food_s/S25_post2_1.jpg",
+            "https://devjin0403.github.io/threads-media/food_s/S25_post2_2.jpg"
+          ],
+          "mediaAltText": [
+            null,
+            null
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "code": "S6",
+    "dish": "딸기 산타컵",
+    "date": "2026-12-24",
+    "time": "11:00",
+    "payload": {
+      "autoPublish": true,
+      "draft": false,
+      "shortener": false,
+      "saveExternalMediaFiles": true,
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "threads"
+        }
+      ],
+      "threadsData": {
+        "replyControl": "EVERYONE",
+        "shareAsInstagramStory": false,
+        "type": "POST"
+      },
+      "twitterData": {
+        "type": "POST"
+      },
+      "text": "크리스마스 케이크 예약 못 했으면 이거면 됨\n\n케이크 사러 갔다가 줄 보고 그냥 돌아온 적 있거든ㅠ\n컵에 카스텔라 깔고 하얀 크림 짜고 딸기 얹었더니\n애들이 산타 모자라고 난리 남 ㅋㅋ\n\n오븐 없이 10분",
+      "publicationDate": {
+        "dateTime": "2026-12-24T11:00:00",
+        "timezone": "Asia/Seoul"
+      },
+      "media": [
+        "https://devjin0403.github.io/threads-media/food_s/S6_post1_1.jpg",
+        "https://devjin0403.github.io/threads-media/food_s/S6_post1_2.jpg"
+      ],
+      "mediaAltText": [
+        null,
+        null
+      ],
+      "descendants": [
+        {
+          "autoPublish": true,
+          "draft": false,
+          "shortener": false,
+          "saveExternalMediaFiles": true,
+          "firstCommentText": "",
+          "providers": [
+            {
+              "network": "threads"
+            }
+          ],
+          "threadsData": {
+            "replyControl": "EVERYONE",
+            "shareAsInstagramStory": false,
+            "type": "POST"
+          },
+          "twitterData": {
+            "type": "POST"
+          },
+          "text": "쿠팡파트너스로 수수료를 지급 받습니다.\n🍓 크리스마스 딸기 산타컵\n케이크 대신 컵에\n\n재료\n딸기 1팩\n카스텔라 2개\n투명컵 4개\n초코펜 1개\n휘핑크림 1통\n\n🔥 생크림 직접 휘핑하다 팔 빠지고 물처럼 흘러서 결국 다 버렸음👇\nhttps://link.coupang.com/a/jfDZuL5BIq\n\n팁\n딸기는 꼭지 쪽을 잘라 세워야 산타 모자 모양이 난다\n크림은 먹기 직전에 짜야 안 꺼진다\n\n레시피\n1️⃣ 카스텔라 깍둑 썰기\n2️⃣ 컵 바닥에 깔기\n3️⃣ 크림 한 겹 짜기\n4️⃣ 딸기 반 갈라 넣기\n5️⃣ 다시 크림 짜기\n6️⃣ 딸기 거꾸로 세워 모자 만들기\n7️⃣ 크림 콕 찍고 초코펜으로 눈 그리기",
+          "publicationDate": {
+            "dateTime": "2026-12-24T11:00:00",
+            "timezone": "Asia/Seoul"
+          },
+          "media": [
+            "https://devjin0403.github.io/threads-media/food_s/S6_post2_1.jpg",
+            "https://devjin0403.github.io/threads-media/food_s/S6_post2_2.jpg"
+          ],
+          "mediaAltText": [
+            null,
+            null
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "code": "S40",
+    "dish": "닭다리살 스테이크",
+    "date": "2026-12-24",
+    "time": "17:00",
+    "payload": {
+      "autoPublish": true,
+      "draft": false,
+      "shortener": false,
+      "saveExternalMediaFiles": true,
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "threads"
+        }
+      ],
+      "threadsData": {
+        "replyControl": "EVERYONE",
+        "shareAsInstagramStory": false,
+        "type": "POST"
+      },
+      "twitterData": {
+        "type": "POST"
+      },
+      "text": "크리스마스라고 레스토랑 예약할 필요 없었음\n\n닭다리살 구우면 맨날 간장 양념이라 특별한 날 느낌이 안 났거든;;\n허브 한 줄기 같이 구웠더니 집 안에 레스토랑 냄새\n남편이 와인 꺼냄 ㅋㅋ\n\n애들은 껍질부터 뜯어먹음",
+      "publicationDate": {
+        "dateTime": "2026-12-24T17:00:00",
+        "timezone": "Asia/Seoul"
+      },
+      "media": [
+        "https://devjin0403.github.io/threads-media/food_s/S40_post1_1.jpg",
+        "https://devjin0403.github.io/threads-media/food_s/S40_post1_2.jpg"
+      ],
+      "mediaAltText": [
+        null,
+        null
+      ],
+      "descendants": [
+        {
+          "autoPublish": true,
+          "draft": false,
+          "shortener": false,
+          "saveExternalMediaFiles": true,
+          "firstCommentText": "",
+          "providers": [
+            {
+              "network": "threads"
+            }
+          ],
+          "threadsData": {
+            "replyControl": "EVERYONE",
+            "shareAsInstagramStory": false,
+            "type": "POST"
+          },
+          "twitterData": {
+            "type": "POST"
+          },
+          "text": "쿠팡파트너스로 수수료를 지급 받습니다.\n🍗 크리스마스 닭다리살 스테이크\n간장 말고 허브 향\n\n재료\n닭다리살 4장\n소금 약간\n후추 약간\n통마늘 6알\n버터 1조각\n올리브오일 1큰술\n로즈마리 약간\n\n🔥 허브솔트만 뿌렸을 땐 짜기만 하고 그 향이 안 났음👇\nhttps://link.coupang.com/a/jfEEqrcjbE\n\n팁\n껍질 쪽부터 구워야 바삭하다\n눌러가며 구워야 고르게 익는다\n\n레시피\n1️⃣ 닭다리살 소금 후추 밑간\n2️⃣ 팬에 올리브오일 두르기\n3️⃣ 껍질 쪽부터 눌러 굽기\n4️⃣ 노릇하면 뒤집기\n5️⃣ 버터 마늘 로즈마리 넣기\n6️⃣ 녹은 버터 끼얹으며 3분\n7️⃣ 5분 쉬었다 썰기",
+          "publicationDate": {
+            "dateTime": "2026-12-24T17:00:00",
+            "timezone": "Asia/Seoul"
+          },
+          "media": [
+            "https://devjin0403.github.io/threads-media/food_s/S40_post2_1.jpg",
+            "https://devjin0403.github.io/threads-media/food_s/S40_post2_2.jpg"
+          ],
+          "mediaAltText": [
+            null,
+            null
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "code": "S7",
+    "dish": "고르곤졸라 또띠아피자",
+    "date": "2026-12-25",
+    "time": "11:00",
+    "payload": {
+      "autoPublish": true,
+      "draft": false,
+      "shortener": false,
+      "saveExternalMediaFiles": true,
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "threads"
+        }
+      ],
+      "threadsData": {
+        "replyControl": "EVERYONE",
+        "shareAsInstagramStory": false,
+        "type": "POST"
+      },
+      "twitterData": {
+        "type": "POST"
+      },
+      "text": "피자집 고르곤졸라 꿀 찍어 먹는 거 집에서 됨\n\n또띠아에 치즈만 올리면 짜고 느끼해서 두 조각 먹고 손 놨었거든;;\n꿀을 좋은 걸로 바꿨더니 짠맛이랑 단맛이 딱 맞음\n크리스마스 아침에 애들이 피자 파티 하자고 함 ㅋㅋ\n\n저장해두고 주말에 해봐",
+      "publicationDate": {
+        "dateTime": "2026-12-25T11:00:00",
+        "timezone": "Asia/Seoul"
+      },
+      "media": [
+        "https://devjin0403.github.io/threads-media/food_s/S7_post1_1.jpg",
+        "https://devjin0403.github.io/threads-media/food_s/S7_post1_2.jpg"
+      ],
+      "mediaAltText": [
+        null,
+        null
+      ],
+      "descendants": [
+        {
+          "autoPublish": true,
+          "draft": false,
+          "shortener": false,
+          "saveExternalMediaFiles": true,
+          "firstCommentText": "",
+          "providers": [
+            {
+              "network": "threads"
+            }
+          ],
+          "threadsData": {
+            "replyControl": "EVERYONE",
+            "shareAsInstagramStory": false,
+            "type": "POST"
+          },
+          "twitterData": {
+            "type": "POST"
+          },
+          "text": "쿠팡파트너스로 수수료를 지급 받습니다.\n🍕 또띠아 고르곤졸라 피자\n꿀이 반은 함\n\n재료\n또띠아 2장\n모짜렐라 1줌\n고르곤졸라 치즈 약간\n아몬드 슬라이스 약간\n아카시아꿀 3큰술\n\n🔥 물엿 찍어 먹어봤는데 단맛만 나고 향이 없어서 다시 안 함👇\nhttps://link.coupang.com/a/jfD0HFppCK\n\n팁\n또띠아는 포크로 구멍을 내야 안 부푼다\n에어프라이어 180도 6분이면 바삭하다\n\n레시피\n1️⃣ 또띠아 포크로 구멍 내기\n2️⃣ 모짜렐라 넓게 올리기\n3️⃣ 고르곤졸라 조금씩 뿌리기\n4️⃣ 아몬드 올리기\n5️⃣ 에어프라이어 180도 6분\n6️⃣ 8조각으로 자르기\n7️⃣ 꿀 찍어 먹기",
+          "publicationDate": {
+            "dateTime": "2026-12-25T11:00:00",
+            "timezone": "Asia/Seoul"
+          },
+          "media": [
+            "https://devjin0403.github.io/threads-media/food_s/S7_post2_1.jpg",
+            "https://devjin0403.github.io/threads-media/food_s/S7_post2_2.jpg"
+          ],
+          "mediaAltText": [
+            null,
+            null
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "code": "S22",
+    "dish": "마라샹궈",
+    "date": "2026-12-25",
+    "time": "17:00",
+    "payload": {
+      "autoPublish": true,
+      "draft": false,
+      "shortener": false,
+      "saveExternalMediaFiles": true,
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "threads"
+        }
+      ],
+      "threadsData": {
+        "replyControl": "EVERYONE",
+        "shareAsInstagramStory": false,
+        "type": "POST"
+      },
+      "twitterData": {
+        "type": "POST"
+      },
+      "text": "마라샹궈 시키면 맵기 조절 실패해서 늘 남겼음\n\n집에서 마라탕 소스로 볶아봤는데 국물 없는 마라탕 맛이지 그 볶음 향이 아니더라ㅠ\n볶음 전용 소스로 바꿨더니 얼얼하고 고소한 가게 맛\n마라 안 먹는다던 남편이 밥 두 공기 먹음 ㄷㄷ\n\n넣고 싶은 거 다 넣어",
+      "publicationDate": {
+        "dateTime": "2026-12-25T17:00:00",
+        "timezone": "Asia/Seoul"
+      },
+      "media": [
+        "https://devjin0403.github.io/threads-media/food_s/S22_post1_1.jpg",
+        "https://devjin0403.github.io/threads-media/food_s/S22_post1_2.jpg"
+      ],
+      "mediaAltText": [
+        null,
+        null
+      ],
+      "descendants": [
+        {
+          "autoPublish": true,
+          "draft": false,
+          "shortener": false,
+          "saveExternalMediaFiles": true,
+          "firstCommentText": "",
+          "providers": [
+            {
+              "network": "threads"
+            }
+          ],
+          "threadsData": {
+            "replyControl": "EVERYONE",
+            "shareAsInstagramStory": false,
+            "type": "POST"
+          },
+          "twitterData": {
+            "type": "POST"
+          },
+          "text": "쿠팡파트너스로 수수료를 지급 받습니다.\n🌶 가게 맛 마라샹궈\n마라탕 소스로 볶으면 안 됨\n\n재료\n소고기 200g\n청경채 2포기\n목이버섯 1줌\n비엔나소시지 1줌\n연근 약간\n땅콩 약간\n마라샹궈 소스 4큰술\n\n🔥 마라탕 소스로 볶았다가 짜고 물이 흥건해서 국이 됐음👇\nhttps://link.coupang.com/a/jfEiGqWV0S\n\n팁\n채소는 데쳐서 넣어야 물이 안 생긴다\n소스는 마지막에 넣어야 안 탄다\n\n레시피\n1️⃣ 연근 목이버섯 끓는 물에 데치기\n2️⃣ 청경채 반 가르기\n3️⃣ 팬에 소고기 볶기\n4️⃣ 소시지 연근 목이 넣고 볶기\n5️⃣ 청경채 넣기\n6️⃣ 소스 넣고 센불 1분\n7️⃣ 땅콩 뿌리기",
+          "publicationDate": {
+            "dateTime": "2026-12-25T17:00:00",
+            "timezone": "Asia/Seoul"
+          },
+          "media": [
+            "https://devjin0403.github.io/threads-media/food_s/S22_post2_1.jpg",
+            "https://devjin0403.github.io/threads-media/food_s/S22_post2_2.jpg"
+          ],
+          "mediaAltText": [
+            null,
+            null
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "code": "S33",
+    "dish": "두부부침",
+    "date": "2026-12-26",
+    "time": "11:00",
+    "payload": {
+      "autoPublish": true,
+      "draft": false,
+      "shortener": false,
+      "saveExternalMediaFiles": true,
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "threads"
+        }
+      ],
+      "threadsData": {
+        "replyControl": "EVERYONE",
+        "shareAsInstagramStory": false,
+        "type": "POST"
+      },
+      "twitterData": {
+        "type": "POST"
+      },
+      "text": "두부부침 양념장에 깨 한 숟갈이 별거 아닌 줄 알았음\n\n간장 양념만 끼얹으면 두부가 짜기만 하고 맛이 납작했거든;;\n볶은 참깨 듬뿍 갈아 넣었더니 고소한 맛이 확 살아남\n반찬 하나로 밥 한 그릇 끝냄\n\n깨는 꼭 갈아서 넣어",
+      "publicationDate": {
+        "dateTime": "2026-12-26T11:00:00",
+        "timezone": "Asia/Seoul"
+      },
+      "media": [
+        "https://devjin0403.github.io/threads-media/food_s/S33_post1_1.jpg",
+        "https://devjin0403.github.io/threads-media/food_s/S33_post1_2.jpg"
+      ],
+      "mediaAltText": [
+        null,
+        null
+      ],
+      "descendants": [
+        {
+          "autoPublish": true,
+          "draft": false,
+          "shortener": false,
+          "saveExternalMediaFiles": true,
+          "firstCommentText": "",
+          "providers": [
+            {
+              "network": "threads"
+            }
+          ],
+          "threadsData": {
+            "replyControl": "EVERYONE",
+            "shareAsInstagramStory": false,
+            "type": "POST"
+          },
+          "twitterData": {
+            "type": "POST"
+          },
+          "text": "쿠팡파트너스로 수수료를 지급 받습니다.\n🧈 두부부침 양념장 한 끗\n깨를 갈아 넣음\n\n재료\n두부 1모\n소금 약간\n식용유 약간\n간장 2큰술\n고춧가루 1작은술\n다진파 1큰술\n볶은참깨 1큰술\n\n🔥 통깨로 뿌렸을 땐 그냥 장식이었는데 갈아 넣으니까 다른 양념이 됐음👇\nhttps://link.coupang.com/a/jfEvUavoqq\n\n팁\n두부는 키친타월로 물기를 빼야 안 튄다\n소금을 살짝 뿌려 두면 부칠 때 안 부서진다\n\n레시피\n1️⃣ 두부 1cm 두께로 썰기\n2️⃣ 키친타월로 물기 빼기\n3️⃣ 소금 살짝 뿌리기\n4️⃣ 팬에 기름 두르고 노릇하게 굽기\n5️⃣ 참깨 손으로 비벼 갈기\n6️⃣ 간장 고춧가루 파 참깨 섞기\n7️⃣ 두부 위에 양념 올리기",
+          "publicationDate": {
+            "dateTime": "2026-12-26T11:00:00",
+            "timezone": "Asia/Seoul"
+          },
+          "media": [
+            "https://devjin0403.github.io/threads-media/food_s/S33_post2_1.jpg",
+            "https://devjin0403.github.io/threads-media/food_s/S33_post2_2.jpg"
+          ],
+          "mediaAltText": [
+            null,
+            null
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "code": "S31",
+    "dish": "진미채볶음",
+    "date": "2026-12-26",
+    "time": "17:00",
+    "payload": {
+      "autoPublish": true,
+      "draft": false,
+      "shortener": false,
+      "saveExternalMediaFiles": true,
+      "firstCommentText": "",
+      "providers": [
+        {
+          "network": "threads"
+        }
+      ],
+      "threadsData": {
+        "replyControl": "EVERYONE",
+        "shareAsInstagramStory": false,
+        "type": "POST"
+      },
+      "twitterData": {
+        "type": "POST"
+      },
+      "text": "진미채볶음 딱딱해지는 거 물엿 타이밍 때문이었음\n\n반찬가게 진미채는 말랑한데 내가 하면 다음 날 돌덩이가 돼서 씹다 턱 아팠거든ㅠ\n불 끄고 물엿을 넣었더니 다음 날도 말랑함\n도시락 반찬 고민 끝 ㄷㄷ\n\n다음 주 반찬 하나 해결",
+      "publicationDate": {
+        "dateTime": "2026-12-26T17:00:00",
+        "timezone": "Asia/Seoul"
+      },
+      "media": [
+        "https://devjin0403.github.io/threads-media/food_s/S31_post1_1.jpg",
+        "https://devjin0403.github.io/threads-media/food_s/S31_post1_2.jpg"
+      ],
+      "mediaAltText": [
+        null,
+        null
+      ],
+      "descendants": [
+        {
+          "autoPublish": true,
+          "draft": false,
+          "shortener": false,
+          "saveExternalMediaFiles": true,
+          "firstCommentText": "",
+          "providers": [
+            {
+              "network": "threads"
+            }
+          ],
+          "threadsData": {
+            "replyControl": "EVERYONE",
+            "shareAsInstagramStory": false,
+            "type": "POST"
+          },
+          "twitterData": {
+            "type": "POST"
+          },
+          "text": "쿠팡파트너스로 수수료를 지급 받습니다.\n🦑 다음 날도 말랑한 진미채볶음\n물엿은 불 끄고\n\n재료\n진미채 200g\n마요네즈 1큰술\n고추장 2큰술\n간장 1큰술\n다진마늘 1작은술\n식용유 1큰술\n깨 약간\n물엿 2큰술\n\n🔥 설탕으로 단맛 냈을 땐 볶는 동안 굳어서 그날 바로 딱딱해졌음👇\nhttps://link.coupang.com/a/jfEtuXmzpk\n\n팁\n진미채는 마요네즈에 버무려 두면 더 부드럽다\n양념은 약불에서 끓여야 안 탄다\n\n레시피\n1️⃣ 진미채 물에 살짝 헹궈 짜기\n2️⃣ 마요네즈 넣고 버무리기\n3️⃣ 팬에 기름 고추장 간장 마늘 넣고 약불\n4️⃣ 양념 보글거리면 불 끄기\n5️⃣ 진미채 넣고 버무리기\n6️⃣ 물엿 넣고 섞기\n7️⃣ 깨 뿌리기",
+          "publicationDate": {
+            "dateTime": "2026-12-26T17:00:00",
+            "timezone": "Asia/Seoul"
+          },
+          "media": [
+            "https://devjin0403.github.io/threads-media/food_s/S31_post2_1.jpg",
+            "https://devjin0403.github.io/threads-media/food_s/S31_post2_2.jpg"
+          ],
+          "mediaAltText": [
+            null,
+            null
+          ]
+        }
+      ]
+    }
+  }
+]
